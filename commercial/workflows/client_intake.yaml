@@ -1,0 +1,53 @@
+client:
+  business_name:
+  contact_name:
+  contact_email:
+  website:
+  industry:
+  geography:
+
+project:
+  asset_or_decision:
+  context_brief:
+  offer_name:
+  funnel_url:
+  desired_action_or_decision:
+  traffic_source_or_launch_context:
+  current_monthly_ad_spend:
+  target_audience:
+  competitors_or_alternatives:
+    - name:
+      url:
+    - name:
+      url:
+    - name:
+      url:
+
+context:
+  known_objections:
+    - 
+  strongest_claims:
+    - 
+  current_winner:
+  current_problem:
+  suspected_failure_points:
+    -
+  analytics_available:
+  sales_notes_available:
+
+simulation:
+  cohorts:
+    - urgent_buyer
+    - careful_comparer
+    - budget_sensitive_buyer
+    - skeptical_buyer
+    - overwhelmed_buyer
+  sessions_per_cohort: 5
+  competitor_pass: true
+  offer_variants:
+    - current
+
+delivery:
+  report_due_date:
+  format: markdown_pdf
+  meeting_included: true

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396" role="img" aria-label="Momus Studio LinkedIn cover">
+  <rect width="1584" height="396" fill="#f7f4ee"/>
+  <rect x="56" y="52" width="92" height="92" fill="#151514"/>
+  <text x="102" y="116" text-anchor="middle" fill="#f7f4ee" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="800">M</text>
+  <text x="182" y="96" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="800">Momus Studio</text>
+  <text x="182" y="142" fill="#1f6f55" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">SYNTHETIC BUYER RESEARCH FOR DIGITAL MARKETERS</text>
+  <text x="56" y="250" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800">Stress-test funnels before more ad spend.</text>
+  <text x="58" y="306" fill="#3f443f" font-family="Inter, Arial, sans-serif" font-size="24">Synthetic buyer traces, coded friction, ranked tests.</text>
+  <g transform="translate(1030 58)">
+    <rect width="458" height="250" fill="#ffffff" stroke="#d7d2c8" stroke-width="2"/>
+    <text x="32" y="54" fill="#5d625d" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="800">COHORT</text>
+    <text x="250" y="54" fill="#5d625d" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="800">FRICTION</text>
+    <text x="32" y="108" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="20">Careful comparer</text>
+    <text x="250" y="108" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="20">Weak proof</text>
+    <line x1="32" y1="138" x2="426" y2="138" stroke="#d7d2c8"/>
+    <text x="32" y="194" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="20">Paid media buyer</text>
+    <text x="250" y="194" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="20">Price anxiety</text>
+  </g>
+</svg>

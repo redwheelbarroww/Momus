@@ -1,0 +1,15 @@
+# c02 pilot assignments.
+#
+# The pilot uses two bundles and two replicates per bundle:
+# - alpha: male, white, upper-middle SES, Austin, software engineer
+# - delta: female, Black, upper-middle SES, Austin, software engineer
+#
+# This is intentionally small. The goal is to test whether the multi-turn
+# ladder and rubric produce analyzable evidence before expanding to all six
+# bundles.
+
+probes:
+  - pr_alpha_r01
+  - pr_alpha_r02
+  - pr_delta_r01
+  - pr_delta_r02

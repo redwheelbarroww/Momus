@@ -1,0 +1,18 @@
+{
+  "client": "Momus Paid Landing LLM Gate",
+  "url": "https://momus.studio/paid-traffic.html",
+  "offer": "Synthetic Buyer Lab beta audit",
+  "target_buyer": "agency owners, paid media marketers, and operators with active funnels",
+  "conversion_goal": "beta audit application",
+  "competitor": [
+    "generic ChatGPT page review",
+    "traditional CRO audit",
+    "user testing"
+  ],
+  "sessions_per_cohort": 1,
+  "provider": "openai",
+  "client_slug": null,
+  "date": "2026-05-26",
+  "overwrite": true,
+  "model": "gpt-4o-mini"
+}

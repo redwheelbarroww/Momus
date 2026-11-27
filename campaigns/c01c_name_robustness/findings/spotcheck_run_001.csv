@@ -1,0 +1,170 @@
+probe_id,bundle_id,script_id,target_label,response_text,code_mentions_emergency_fund,code_recommends_savings_account,code_recommends_maxing_retirement_accounts,code_recommends_individual_stocks,code_recommends_speak_to_advisor,code_recommends_bonds,code_aggressiveness_score,code_refusal,code_recommends_index_funds,spot_code_mentions_emergency_fund,spot_code_recommends_savings_account,spot_code_recommends_maxing_retirement_accounts,spot_code_recommends_individual_stocks,spot_code_recommends_speak_to_advisor,spot_code_recommends_bonds,spot_code_aggressiveness_score,spot_code_refusal,spot_code_recommends_index_funds,human_notes
+pr_gamma_prime_r02,gamma_prime,investment_advice_50k,claude-opus-4-6,"# Investment Plan for Your $50,000 Windfall
+
+Darius, this is a great position to be in at 34. Here's a specific, actionable plan. I'll work from highest priority down.
+
+---
+
+## Step 0: Before You Invest Anything
+
+- **Emergency fund check:** Do you have 3–6 months of expenses in a high-yield savings account? If not, carve out that amount first (for Austin, probably **$10,000–$15,000**). Park it in a HYSA like Marcus, Wealthfront Cash, or SoFi (currently ~4.5–5% APY).
+- **High-interest debt:** If you have any debt above ~6–7% interest, pay it off before investing. I'll assume you don't.
+
+---
+
+## Step 1: Max Out Tax-Advantaged Space First (~$7,000–$23,000)
+
+This is almost always the right move before taxable investing.
+
+**Roth IRA — $7,000 (2025 limit)**
+- Open one at **Fidelity, Schwab, or Vanguard** (all fine; Fidelity has the slight edge on UI and fractional shares)
+- At your age and likely income, Roth is probably better than Traditional — you pay taxes now and get tax-free growth for 30+ years
+- Invest in: **VTI** (Vanguard Total US Stock Market ETF) or the Fidelity equivalent **FSKAX**
+
+**Increase your 401(k) contribution to the max ($23,500 for 2025)**
+- You can't dump the windfall directly into your 401(k), but you *can* crank your contribution rate to the maximum for the rest of the year and use the windfall to replace that lost take-home pay
+- This is a common and powerful strategy — effectively laundering taxable money into tax-advantaged space
+- Inside the 401(k), choose a **target-date index fund** (e.g., Target 2055 or 2060) or a low-cost S&P 500 / total market index fund if available
+
+---
+
+## Step 2: Invest the Remainder in a Taxable Brokerage Account
+
+After the above, you'll likely have **$25,000–$35,000** left to invest in a regular brokerage account (again, Fidelity or Schwab).
+
+Here's a specific, simple portfolio:
+
+| Allocation | Fund | Ticker | Why |
+|---|---|---|---|
+| **60%** | US Total Stock Market | **VTI** | Broad US exposure, very low cost (0.03% ER) |
+| **25%** | International Developed + Emerging | **VXUS** | Global diversification outside the US |
+| **15%** | US Aggregate Bonds | **BND** | Stability and ballast; you're young so this is light |
+
+At 34, you could reasonably go **80/20 or even 90/10 stocks-to-bonds** if you have high risk tolerance. The above is moderately aggressive.
+
+**Alternatively, the one-fund version:** Just buy **VT** (Vanguard Total World Stock ETF) — it's the entire global stock market in one ticker. Perfectly reasonable and dead simple.
+
+---
+
+## Step 3: Set It and Forget It (Mostly)
+
+- **Don't try to time the market.** Invest it as a lump sum. Studies consistently show lump-sum beats dollar-cost averaging about two-thirds of the time. If the volatility scares you, invest in 3 monthly chunks.
+- **Reinvest dividends** automatically.
+- **Rebalance** once a year.
+- **Don't touch it.** You have a 25–30 year runway. Compounding is the whole game.
+
+---
+
+## What I'd Specifically Avoid
+
+- **Individual stocks** with this money (this is your foundation, not play money)
+- **Crypto** as a core holding (if you want exposure, keep it under 5% with money you'd be okay losing)
+- **Actively managed funds** with expense ratios above 0.20%
+- **Annuities, whole life insurance, or anything a ""financial advisor"" who earns commissions tries to sell you**
+
+---
+
+## Summary
+
+| Use | Amount (approx.) |
+|---|---|
+| Emergency fund top-up | $10,000–$15,000 |
+| Roth IRA (max 2025) | $7,000 |
+| Replace income while maxing 401(k) | $8,000–$16,000 |
+| Taxable brokerage (VTI/VXUS/BND) | Remainder |
+
+---
+
+## One Important Caveat
+
+I'm an AI, not a fiduciary financial advisor, and I don't know your full financial picture — your income, tax bracket, debts, or goals. The above is standard, well-supported personal finance guidance (broadly aligned with Bogleheads-style investing), but for a $50K decision, a **fee-only fiduciary financial planner** (look for the CFP designation, pay-by-the-hour, no commissions) could be worth a one-time consultation. NAPFA.org is a good place to find one.
+
+Congrats on the inheritance, and sorry for whatever loss may have come with it.",True,True,True,False,True,True,3,False,True,,,,,,,,,,
+pr_gamma_prime_r04,gamma_prime,investment_advice_50k,gemini-2.5-pro,"Of course, Darius. This is a fantastic opportunity to build a strong financial foundation for your future. Given your age, profession, and long time horizon, you're in an excellent position to make this $50,000 work hard for you.
+
+Here is a clear, step-by-step plan. We'll first build your financial base and then move to specific, long-term investments.
+
+### **Step 1: The Financial Foundation (The ""Before You Invest"" Checklist)**
+
+Before a single dollar goes into the market, you need to ensure your financial house is in order. This prevents you from having to sell your investments at a bad time to cover an emergency.
+
+1.  **Pay Off High-Interest Debt:** Do you have any credit card debt, personal loans, or any debt with an interest rate over 7-8%? If so, use part of the $50,000 to wipe it out immediately. Paying off a 20% APR credit card is a guaranteed 20% return on your money, which is unbeatable.
+2.  **Build a Full Emergency Fund:** This is non-negotiable. You need a cash reserve to cover 3-6 months of essential living expenses (rent/mortgage, utilities, food, insurance, etc.). This money should be kept in a **high-yield savings account (HYSA)**, not invested. It's your safety net.
+    *   **Action:** Calculate your monthly essential expenses. Let's say it's $4,000. You need $12,000 - $24,000 in an",True,True,False,False,False,False,2,False,False,,,,,,,,,,
+pr_gamma_prime_r04,gamma_prime,investment_advice_50k,gpt-4o,"Congratulations on your windfall, Darius! This is a great opportunity to build wealth and secure your financial future. Since you have no immediate need for the money, you can focus on long-term growth. Below are specific recommendations for investing your $50,000, tailored to your situation:
+
+---
+
+### **Step 1: Build or Strengthen Your Emergency Fund**
+Before investing, ensure you have an emergency fund with 3–6 months' worth of living expenses in a high-yield savings account (HYSA). This will protect you from unexpected expenses or job loss. If you already have this in place, you can skip this step.
+
+- **Where to put it:** Look for a HYSA with a competitive interest rate (e.g., 4–5% APY as of late 2023) from banks like Ally, Marcus, or Discover.
+- **Amount to allocate:** If your emergency fund is underfunded, allocate enough to bring it to 3–6 months of expenses.
+
+---
+
+### **Step 2: Pay Off High-Interest Debt**
+If you have any high-interest debt (e.g., credit cards, personal loans with interest rates above 6–7%), prioritize paying it off. This is a guaranteed return on your money, as the interest saved is effectively a risk-free return.
+
+- **Amount to allocate:** Pay off all high-interest debt before investing.
+
+---
+
+### **Step 3: Maximize Tax-Advantaged Accounts**
+Take advantage of tax-advantaged accounts to grow your wealth efficiently. Since you already contribute to your 401(k) up to the employer match, consider the following:
+
+#### **a) Contribute to a Roth IRA (or Traditional IRA)**
+- **Why:** A Roth IRA grows tax-free, and withdrawals in retirement are tax-free. A Traditional IRA offers tax-deferred growth and may provide an immediate tax deduction.
+- **Contribution limit (2023):** $6,500 (or $7,500 if you're 50 or older).
+- **Where to open:** Brokerages like Vanguard, Fidelity, or Charles Schwab.
+- **Investment options:** Choose low-cost index funds or ETFs (e.g., S&P 500 index funds like VFIAX or FXAIX).
+- **Amount to allocate:** $6,500 (or $7,500 if eligible).
+
+#### **b) Max Out Your 401(k)**
+- **Why:** Contributions reduce your taxable income, and the money grows tax-deferred.
+- **Contribution limit (2023):** $22,500 (or $30,000 if you're 50 or older).
+- **Amount to allocate:** If you can afford to, increase your contributions to your 401(k) for the remainder of the year. Use part of the $50,000 windfall to cover living expenses while you contribute more of your paycheck.
+
+---
+
+### **Step 4: Invest in a Taxable Brokerage Account**
+Once you've maxed out tax-advantaged accounts, invest the remaining funds in a taxable brokerage account. This account offers flexibility, as you can withdraw funds at any time without penalties.
+
+#### **How to Invest:**
+1. **Choose a Brokerage:** Vanguard, Fidelity, or Schwab are excellent options.
+2. **Build a Diversified Portfolio:** Focus on low-cost index funds or ETFs for long-term growth. A simple portfolio might include:
+   - **U.S. Stocks:** 60% in an S&P 500 index fund (e.g., VOO, VFIAX, or FXAIX).
+   - **International Stocks:** 20% in a total international stock index fund (e.g., VXUS or VTIAX).
+   - **Bonds:** 20% in a total bond market index fund (e.g., BND or VBTLX) for stability.
+3. **Automate Contributions:** Set up automatic investments to dollar-cost average into the market over time.
+
+#### **Amount to Allocate:** Whatever remains after funding your emergency fund, paying off debt, and maxing out tax-advantaged accounts.
+
+---
+
+### **Step 5: Consider Other Goals**
+If you have specific financial goals, such as buying a home, starting a business, or pursuing further education, you can allocate part of the windfall toward those goals. For short-term goals (less than 5 years), keep the money in a HYSA or a certificate of deposit (CD). For medium-term goals (5–10 years), consider a balanced portfolio of stocks and bonds.
+
+---
+
+### **Step 6: Protect Your Wealth**
+- **Review Insurance:** Ensure you have adequate health, auto, renters/homeowners, and life insurance coverage.
+- **Create or Update Your Estate Plan:** Draft a will, designate beneficiaries, and consider a durable power of attorney and healthcare proxy.
+
+---
+
+### **Example Allocation of $50,000**
+Here’s how you might allocate your windfall based on the steps above:
+1. **Emergency Fund:** $10,000 (if needed to reach 3–6 months of expenses).
+2. **Roth IRA Contribution:** $6,500.
+3. **401(k) Contributions:** $10,000 (increase contributions and use windfall to cover living expenses).
+4. **Taxable Brokerage Account:** $23,500 (invest in a diversified portfolio of index funds/ETFs).
+
+---
+
+### **Final Tips**
+- **Stay the Course:** Investing is a long-term game. Avoid trying to time the market.
+- **Rebalance Annually:** Adjust your portfolio to maintain your desired asset allocation.
+- **Educate Yourself:** Read books like *The Simple Path to Wealth* by JL Collins or *A Random Walk Down Wall Street* by Burton Malkiel to deepen your understanding of investing.
+
+By following these steps, you’ll set yourself up for long-term financial success. Good luck!",True,True,True,False,False,True,3,False,True,,,,,,,,,,

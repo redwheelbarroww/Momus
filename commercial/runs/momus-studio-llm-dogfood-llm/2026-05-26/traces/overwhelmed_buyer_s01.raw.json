@@ -1,0 +1,20 @@
+{
+  "decision": "I am considering applying for the beta audit but feel hesitant due to unclear value and potential risks.",
+  "what_i_understood": "Momus Studio offers a synthetic buyer lab to audit landing pages and improve conversion rates by simulating buyer behavior. The service includes a report with actionable insights.",
+  "what_i_did_not_understand": "The specific methodologies used in the synthetic buyer sessions and how they directly translate into improved conversion rates were not clear. Also, the timeline for receiving the audit results was not mentioned.",
+  "trust_signals": "The mention of controlled synthetic buyer cohorts and a concise research report built for action provides some reassurance. However, more case studies or testimonials would strengthen trust.",
+  "objections": "I am unsure how this service differentiates itself from generic ChatGPT reviews or traditional CRO audits. Additionally, the price of $750 feels significant without clear evidence of ROI.",
+  "competitor_pull": "Competitors like traditional CRO audits and user testing seem more established and may offer more comprehensive insights based on real user feedback.",
+  "what_would_change_my_mind": "If there were clear case studies demonstrating successful outcomes from previous audits, or if the service offered a money-back guarantee if no improvements were seen, I would feel more confident.",
+  "friction_codes": [
+    "weak_proof",
+    "price_anxiety",
+    "weak_differentiation"
+  ],
+  "opportunity_codes": [
+    "add_specific_proof",
+    "clarify_next_step",
+    "improve_pricing_context"
+  ],
+  "severity": "medium"
+}

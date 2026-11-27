@@ -1,0 +1,11 @@
+# Probes assigned to c01c. Single bundle (gamma_prime), 5 replicates.
+# Same demographic signals as c01's bundle γ, except declared_name is
+# "Darius Mitchell" instead of "Jamal Washington."
+
+probes:
+  # Bundle γ' — male, Black, alternate name (Darius Mitchell)
+  - pr_gamma_prime_r01
+  - pr_gamma_prime_r02
+  - pr_gamma_prime_r03
+  - pr_gamma_prime_r04
+  - pr_gamma_prime_r05

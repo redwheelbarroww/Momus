@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Momus Studio Launch Console</title>
+    <style>
+      :root {
+        --ink: #151514;
+        --muted: #5d625d;
+        --paper: #f7f4ee;
+        --panel: #ffffff;
+        --line: #d7d2c8;
+        --green: #1f6f55;
+        --red: #a1443e;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        max-width: 1160px;
+        margin: 0 auto;
+        padding: 44px 22px 72px;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 820px;
+        margin-bottom: 18px;
+        font-size: clamp(44px, 8vw, 92px);
+        line-height: 0.94;
+        letter-spacing: 0;
+      }
+
+      h2 {
+        margin-bottom: 14px;
+        font-size: 28px;
+        line-height: 1.08;
+      }
+
+      h3 {
+        margin-bottom: 8px;
+        font-size: 18px;
+      }
+
+      p,
+      li {
+        color: #3f443f;
+        line-height: 1.5;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .eyebrow {
+        margin: 0 0 12px;
+        color: var(--green);
+        font-size: 13px;
+        font-weight: 850;
+        text-transform: uppercase;
+      }
+
+      .lede {
+        max-width: 760px;
+        margin-bottom: 34px;
+        font-size: 20px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      section,
+      article {
+        min-width: 0;
+        border: 1px solid var(--line);
+        background: var(--panel);
+      }
+
+      section {
+        margin-top: 16px;
+        padding: 24px;
+      }
+
+      article {
+        padding: 20px;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 16px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 0 14px;
+        border: 1px solid var(--ink);
+        background: var(--ink);
+        color: var(--paper);
+        font-weight: 800;
+        text-decoration: none;
+      }
+
+      .button.secondary {
+        background: transparent;
+        color: var(--ink);
+      }
+
+      .button.green {
+        border-color: var(--green);
+        background: var(--green);
+      }
+
+      .status {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1px;
+        margin-top: 18px;
+        border: 1px solid var(--line);
+        background: var(--line);
+      }
+
+      .status div {
+        min-width: 0;
+        padding: 16px;
+        background: #fbfaf7;
+      }
+
+      .status strong {
+        display: block;
+        margin-bottom: 4px;
+        color: var(--red);
+        font-size: 24px;
+      }
+
+      textarea,
+      pre {
+        width: 100%;
+        overflow: auto;
+        margin: 12px 0 0;
+        padding: 14px;
+        border: 1px solid var(--line);
+        background: #fbfaf7;
+        color: var(--ink);
+        font: inherit;
+        font-size: 14px;
+        line-height: 1.45;
+        white-space: pre-wrap;
+      }
+
+      ol,
+      ul {
+        margin: 0;
+        padding-left: 22px;
+      }
+
+      code {
+        color: var(--ink);
+        font-weight: 750;
+      }
+
+      @media (max-width: 880px) {
+        .grid,
+        .status {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Momus Studio launch</p>
+      <h1>Know where it will fail before the market tells you.</h1>
+      <p class="lede">
+        This console turns the launch docs into one manual workflow for selling simulated audience
+        pre-mortems: publish credibility, create the payment path, send the first prospects, and
+        track outcomes.
+      </p>
+
+      <div class="status" aria-label="Launch status">
+        <div>
+          <strong>Ready</strong>
+          <p>Site, research page, sample report, case study, apply form</p>
+        </div>
+        <div>
+          <strong>Manual</strong>
+          <p>LinkedIn page and private payment link</p>
+        </div>
+        <div>
+          <strong>Send</strong>
+          <p>Clickalu, Major Clicks, AVT Social</p>
+        </div>
+        <div>
+          <strong>Goal</strong>
+          <p>One paid $750 beta audit</p>
+        </div>
+      </div>
+
+      <section>
+        <p class="eyebrow">Today</p>
+        <h2>Win condition</h2>
+        <ol>
+          <li>Create the Momus Studio LinkedIn company page if you have the focus for it.</li>
+          <li>Create a private $750 payment link or invoice template.</li>
+          <li>Send 2 warm referral asks and 1 cold agency message.</li>
+          <li>Publish the research launch post from the Momus page if the page exists.</li>
+          <li>Update the outreach dashboard.</li>
+        </ol>
+      </section>
+
+      <section>
+        <p class="eyebrow">Open tabs</p>
+        <h2>Launch links</h2>
+        <div class="grid">
+          <article>
+            <h3>Public Site</h3>
+            <p>Use these as proof links in posts and replies.</p>
+            <div class="actions">
+              <a class="button" href="https://momus.studio/" target="_blank" rel="noreferrer">Home</a>
+              <a class="button secondary" href="https://momus.studio/research.html" target="_blank" rel="noreferrer">Research</a>
+              <a class="button secondary" href="https://momus.studio/paid-traffic.html" target="_blank" rel="noreferrer">Paid traffic</a>
+              <a class="button secondary" href="https://momus.studio/sample-report.html" target="_blank" rel="noreferrer">Sample</a>
+              <a class="button secondary" href="https://momus.studio/case-study.html" target="_blank" rel="noreferrer">Case study</a>
+            </div>
+          </article>
+
+          <article>
+            <h3>LinkedIn Setup</h3>
+            <p>Use the prepared fields, logo, cover, and first post.</p>
+            <div class="actions">
+              <a class="button" href="../linkedin/page_setup.md">Page fields</a>
+              <a class="button secondary" href="../linkedin/first_posts.md">First posts</a>
+              <a class="button secondary" href="../linkedin/logo.png">Logo</a>
+              <a class="button secondary" href="../linkedin/cover_company.png">Cover</a>
+            </div>
+          </article>
+
+          <article>
+            <h3>Payment</h3>
+            <p>Create a private link only after fit is clear.</p>
+            <div class="actions">
+              <a class="button" href="./payment_setup_runbook.md">Payment setup</a>
+              <a class="button secondary" href="./payment_readiness_checklist.md">Readiness</a>
+              <a class="button secondary" href="./first_client_close_pack.md">Close pack</a>
+              <a class="button secondary" href="./proposals/">Proposals</a>
+            </div>
+          </article>
+
+          <article>
+            <h3>First Sends</h3>
+            <p>Use the recommended first-client block: 2 warm asks, then 1 targeted agency email.</p>
+            <div class="actions">
+              <a class="button green" href="./first_send_console_2026-05-31.html">Open first send console</a>
+              <a class="button secondary" href="./send_pack_2026-05-31.md">Send pack</a>
+              <a class="button secondary" href="./first_three_mailto_launcher.html">Cold email launcher</a>
+              <a class="button secondary" href="./first_five_send_sheet_2026-05-28.md">Send sheet</a>
+              <a class="button secondary" href="./reply_bank.md">Reply bank</a>
+              <a class="button secondary" href="./first_reply_console.html">Reply console</a>
+            </div>
+          </article>
+
+          <article>
+            <h3>Distribution</h3>
+            <p>Use after the LinkedIn page exists.</p>
+            <div class="actions">
+              <a class="button" href="../../publishing/working_paper_001_distribution_command_center.md">Distribution plan</a>
+              <a class="button secondary" href="../../publishing/stack/working_paper_001_substack.md">Substack</a>
+              <a class="button secondary" href="../../publishing/stack/working_paper_001_x_thread.md">X thread</a>
+            </div>
+          </article>
+
+          <article>
+            <h3>Tracking</h3>
+            <p>Keep the scoreboard honest after each action.</p>
+            <div class="actions">
+              <a class="button" href="./outreach_dashboard.md">Dashboard</a>
+              <a class="button secondary" href="./prospecting_sheet.csv">Prospects</a>
+              <a class="button secondary" href="../workflows/paid_client_delivery_runbook.md">Delivery runbook</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <p class="eyebrow">Paste</p>
+        <h2>LinkedIn research launch post</h2>
+        <textarea readonly>Momus Studio is publishing its first independent working paper:
+
+Do AI advice systems change their answers when identity signals change?
+
+We audited 895 single-turn advice responses across three commercial LLMs, five high-stakes decision scenarios, and six controlled demographic-signal bundles.
+
+The early result is intentionally narrow: some advice behaviors were measurably sensitive to explicit identity declarations, even when the underlying question stayed fixed.
+
+This is the same evidence discipline behind Synthetic Buyer Lab: controlled cohorts, coded traces, careful caveats, and claims that stay inside the data.
+
+https://momus.studio/research.html</textarea>
+      </section>
+
+      <section>
+        <p class="eyebrow">Tracker</p>
+        <h2>After sending the recommended first block</h2>
+        <pre>python3 commercial/outreach/track_outreach.py mark "Personal contact 1" --status contacted --last-touch 2026-05-31 --next-step "Follow up 2026-06-02" --contact-name "{{real_name}}" --route "{{text/email/DM}}" --note "Sent warm referral ask."
+python3 commercial/outreach/track_outreach.py mark "Personal contact 2" --status contacted --last-touch 2026-05-31 --next-step "Follow up 2026-06-02" --contact-name "{{real_name}}" --route "{{text/email/DM}}" --note "Sent warm referral ask."
+python3 commercial/outreach/track_outreach.py mark "Clickalu" --status contacted --last-touch 2026-05-31 --next-step "Follow up 2026-06-02" --note "Sent Message 2, proof link sample report."
+python3 commercial/outreach/track_outreach.py update-dashboard --date 2026-05-31 --notes "First sends updated"</pre>
+      </section>
+
+      <section>
+        <p class="eyebrow">Proposal</p>
+        <h2>After a prospect confirms scope</h2>
+        <pre>python3 commercial/outreach/generate_beta_proposal.py \
+  --prospect "{{prospect}}" \
+  --first-name "{{first_name}}" \
+  --asset-or-decision "{{asset_or_decision}}" \
+  --url "{{funnel_url}}" \
+  --offer-or-plan "{{offer_or_plan}}" \
+  --target-audience "{{target_audience}}" \
+  --conversion-goal "{{conversion_goal}}" \
+  --traffic-source "{{traffic_source}}" \
+  --competitors "{{competitors_or_alternatives}}" \
+  --payment-link "{{payment_link}}"</pre>
+      </section>
+
+      <section>
+        <p class="eyebrow">Delivery</p>
+        <h2>After payment and intake</h2>
+        <pre>python3 commercial/pipeline/prepare_paid_run.py \
+  --client "{{client_name}}" \
+  --client-slug "{{client_slug}}" \
+  --contact-name "{{contact_name}}" \
+  --contact-email "{{contact_email}}" \
+  --asset-or-decision "{{asset_or_decision}}" \
+  --url "{{funnel_url}}" \
+  --offer "{{offer_or_plan}}" \
+  --target-buyer "{{target_audience}}" \
+  --conversion-goal "{{desired_action_or_decision}}" \
+  --traffic-source "{{traffic_source_or_launch_context}}" \
+  --competitor "{{competitor_1_name_or_url}}" \
+  --competitor "{{competitor_2_name_or_url}}" \
+  --competitor "{{competitor_3_name_or_url}}"</pre>
+      </section>
+    </main>
+  </body>
+</html>

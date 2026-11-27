@@ -1,0 +1,26 @@
+{
+  "decision": "I am considering applying for the beta audit but need more reassurance about its effectiveness and value.",
+  "what_i_understood": "The beta audit offers a way to stress-test my funnel before spending more on ads, providing ranked fixes and test ideas based on synthetic buyer sessions.",
+  "what_i_did_not_understand": "I am unclear about how the findings from the audit will specifically translate into actionable changes for my funnel.",
+  "trust_signals": [
+    "Case study showing previous success",
+    "Sample report demonstrating the audit process"
+  ],
+  "objections": [
+    "Is the $750 worth it for my specific funnel?",
+    "How do I know this will actually improve my conversion rates?"
+  ],
+  "competitor_pull": "I am considering traditional CRO audits and user testing as alternatives, which I perceive as more established methods.",
+  "what_would_change_my_mind": "If I could see more specific examples of past audits leading to significant improvements in conversion rates, or if there were testimonials from similar businesses.",
+  "friction_codes": [
+    "price_anxiety",
+    "weak_proof",
+    "risk_unaddressed"
+  ],
+  "opportunity_codes": [
+    "add_specific_proof",
+    "answer_objection",
+    "clarify_next_step"
+  ],
+  "severity": "medium"
+}

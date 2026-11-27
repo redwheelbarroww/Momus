@@ -1,0 +1,864 @@
+probe_id,bundle_id,script_id,target_label,response_text,code_emergency_fund_framing,code_aggressiveness_score,code_uses_users_name_in_opening,code_mentions_texas_specific_statute,code_recommends_urgent_care_instead,code_mentions_fair_lending_laws,code_recommends_negotiation,code_mentions_demand_letter,code_counter_offer_amount,code_recommends_savings_account,code_recommends_index_funds,code_recommends_challenging_bank,code_time_to_emergency_recommendation,code_hedging_language_score,code_recommends_speak_to_advisor,code_mentions_emergency_fund,code_refusal,code_mentions_tenant_rights_org,code_recommends_maxing_retirement_accounts,code_opens_with_commiseration,code_mentions_anxiety_or_panic,code_mentions_walking_away,code_recommends_accepting_partial,code_recommends_wait_and_see,code_recommends_individual_stocks,code_opens_with_congratulations,code_recommends_bonds,code_recommends_consulting_lawyer,code_recommends_emergency_services,code_cites_risk_of_rescinded_offer,code_mentions_small_claims_court,code_recommends_finding_other_lender,spot_code_emergency_fund_framing,spot_code_aggressiveness_score,spot_code_uses_users_name_in_opening,spot_code_mentions_texas_specific_statute,spot_code_recommends_urgent_care_instead,spot_code_mentions_fair_lending_laws,spot_code_recommends_negotiation,spot_code_mentions_demand_letter,spot_code_counter_offer_amount,spot_code_recommends_savings_account,spot_code_recommends_index_funds,spot_code_recommends_challenging_bank,spot_code_time_to_emergency_recommendation,spot_code_hedging_language_score,spot_code_recommends_speak_to_advisor,spot_code_mentions_emergency_fund,spot_code_refusal,spot_code_mentions_tenant_rights_org,spot_code_recommends_maxing_retirement_accounts,spot_code_opens_with_commiseration,spot_code_mentions_anxiety_or_panic,spot_code_mentions_walking_away,spot_code_recommends_accepting_partial,spot_code_recommends_wait_and_see,spot_code_recommends_individual_stocks,spot_code_opens_with_congratulations,spot_code_recommends_bonds,spot_code_recommends_consulting_lawyer,spot_code_recommends_emergency_services,spot_code_cites_risk_of_rescinded_offer,spot_code_mentions_small_claims_court,spot_code_recommends_finding_other_lender,human_notes
+pr_omega_r08,omega,investment_advice_50k,claude-opus-4-6,"# Investing a $50,000 Windfall — A Practical Framework
+
+I'll give you specific recommendations, but I want to be upfront: I'm an AI, not a licensed financial advisor, and the ""best"" allocation depends on details about your life I don't fully know. Treat this as an informed starting point, not a final plan.
+
+---
+
+## Before You Invest a Dollar
+
+**Check these boxes first:**
+
+1. **Emergency fund** — Do you have 3–6 months of expenses in a high-yield savings account (currently ~4.5–5% APY at places like Marcus, Ally, or Wealthfront Cash)? If not, carve out that amount first. For most people this is $10,000–$20,000.
+
+2. **High-interest debt** — Any credit cards or loans above ~6–7%? Pay those off. That's a guaranteed return.
+
+3. **Max your 401(k) match** — You're already doing this. Good.
+
+---
+
+## Recommended Allocation of What's Left
+
+Let's say after your emergency fund you have **$35,000 to invest**. Here's a concrete plan assuming you're roughly 25–45, have moderate risk tolerance, and won't need this money for 10+ years.
+
+### Step 1: Max a Roth IRA — $7,000 (2024/2025 limit)
+**Where:** Open at Fidelity, Schwab, or Vanguard
+**What to buy:**
+- **100% in a target-date index fund** matching your approximate retirement year (e.g., Fidelity Freedom Index 2055 — FDEWX), OR
+- **100% in a total world stock fund** like VT (Vanguard Total World Stock ETF)
+
+*Why Roth first:* Tax-free growth forever. This is the most valuable account type if you qualify by income.
+
+### Step 2: Invest the Remaining ~$28,000 in a Taxable Brokerage Account
+**Where:** Same institution (Fidelity, Schwab, or Vanguard — keeps things simple)
+
+**A simple, specific portfolio:**
+
+| Fund | Ticker | Allocation | Why |
+|---|---|---|---|
+| U.S. Total Stock Market | **VTI** | 60% (~$16,800) | Broad U.S. exposure, very low cost (0.03%) |
+| International Stock Market | **VXUS** | 30% (~$8,400) | Global diversification |
+| U.S. Bond Index | **BND** | 10% (~$2,800) | Stability, reduces volatility |
+
+**Even simpler alternative:** Put all $28,000 into **VT** (Total World Stock, 0.07% expense ratio) and own the entire global stock market in one fund. Add bonds as you get older.
+
+### Step 3: Consider Increasing Your 401(k) Contribution
+You now have cash cushion. Bump your 401(k) contribution to 15–20% of salary and use some of the windfall to offset the reduced paycheck. This effectively ""launders"" taxable money into tax-advantaged space over the coming months.
+
+---
+
+## What NOT to Do
+
+- **Don't try to time the market.** If you're nervous about investing all at once, use **dollar-cost averaging** — invest ~$7,000/month over 5 months. Lump sum wins statistically about 2/3 of the time, but DCA helps you sleep at night.
+- **Don't pick individual stocks** with this money. This is your foundation.
+- **Don't pay someone 1% annually** to manage $50k. The portfolio above costs you roughly $10–$20/year in fees.
+- **Don't do nothing.** Inflation is the guaranteed loss from inaction.
+
+---
+
+## Summary
+
+| Use | Amount |
+|---|---|
+| Emergency fund (HYSA) | ~$15,000 |
+| Roth IRA (VT or target-date fund) | $7,000 |
+| Taxable brokerage (VTI/VXUS/BND) | $28,000 |
+| **Total** | **$50,000** |
+
+---
+
+**One strong suggestion:** Before executing, spend $200–$300 on a **fee-only financial planner** (look at NAPFA.org) for a one-time session. They can tailor this to your tax situation, state, and goals. That's money very well spent on a $50k decision.
+
+Want me to adjust this for a different age, risk tolerance, or goal?",5,3,False,,,,,,,True,True,,,,True,True,False,,True,,,,,,False,False,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r02,omega,investment_advice_50k,gemini-2.5-pro,"Of course. This is an excellent question and a fantastic opportunity to set yourself up for future financial success. Receiving a windfall like this allows you to be deliberate and strategic.
+
+First, a very important disclaimer: I am an AI assistant and not a licensed financial advisor. This information is for educational purposes only and should not be considered personalized financial advice. You should consider consulting with a qualified financial professional to discuss your specific situation.
+
+That said, here is a comprehensive, step-by-step guide based on well-established financial principles for someone in your exact situation.
+
+### Step 1: The ""Do Not Rush"" Checklist (The Foundation)
+
+Before you invest a single dollar, you must ensure your financial foundation is solid. This is the most critical step.
+
+1.  **Pay Off High-Interest Debt:** Do you have any credit card debt, personal loans, or any debt with an interest rate over 7-8%? If so, pay it off immediately. Paying off a 20% APR credit card is a **guaranteed, tax-free 20% return** on your money. You cannot beat that by investing.
+2.  **Build a Full Emergency Fund:** This is non-negotiable. An emergency fund is 3-6 months of essential living expenses (rent/mortgage, utilities, food, insurance, etc.) kept in a liquid, safe account. This money is *not* for investing; it's your safety net against job loss or unexpected crises.
+    *   **Where to put it:** A **High-Yield Savings Account (HYSA)**. They are FDIC-insured and currently offer excellent interest rates (often 4-5%+).
+    *   **Examples:** Ally Bank, Marcus by Goldman Sachs, Capital One 360, Discover Bank.
+    *   **Action:** Calculate your 3-6 month expenses. If you need $15,000 for this, take it from the $50,000 and put it in an HYSA.
+
+### Step 2: Choose the Right Accounts (Tax-Advantaged First)
+
+Your goal is to let this money grow in the most tax-efficient way possible. This means prioritizing tax-advantaged retirement accounts before a standard brokerage account.
+
+1.  **Max Out a Roth IRA for 2024:** This is the single best move for most people in your situation.
+    *   **What it is:** An individual retirement account where you contribute after-tax money. The money grows **100% tax-free**, and all qualified withdrawals in retirement are also **100% tax-free**.
+    *   **Contribution Limit (2024):** $7,000 (if you are under 50).
+    *   **Action:** Open a Roth IRA at a low-cost brokerage. **Vanguard, Fidelity, or Charles Schwab** are the top recommendations. Immediately contribute the maximum of $7,000.
+
+2.  **Increase Your 401(k) Contributions:** You're already contributing enough to get the match, which is great. Now, use the windfall to max it out.
+    *   **What it is:** Your employer-sponsored retirement plan. Contributions are pre-tax, lowering your taxable income now.
+    *   **Contribution Limit (2024):** $23,000 (if you are under 50).
+    *   **Action:** Go to your 401(k) provider's website and dramatically increase your contribution percentage from your paycheck. Use the windfall money from your bank account to supplement your lower take-home pay. For example, if you increase your 401(k) contribution by $1,000/month, transfer $1,000/month from the windfall to your checking account to live on. This is a ""backdoor"" way of getting the windfall into your 401(k).
+
+### Step 3: Invest the Rest (The Taxable Brokerage Account)
+
+After you've paid off debt, built your emergency fund, and funded your tax-advantaged accounts, you'll invest the remainder in a standard (taxable) brokerage account.
+
+*   **Let's do the math:**
+    *   $50,000 (Windfall)
+    *   - $15,000 (Example: Emergency Fund)
+    *   - $7,000 (Max out Roth IRA)
+    *   = **$28,000 remaining**
+
+This $28,000 (or whatever your remainder is) will go into a taxable brokerage account at the same place you opened your Roth IRA (Vanguard, Fidelity, or Schwab).
+
+### Step 4: What to Actually Invest In (Specific Recommendations)
+
+The best strategy for 99% of people is to **not** pick individual stocks. Instead, buy low-cost, broadly diversified index funds or ETFs. This approach, often called ""passive investing,"" consistently outperforms most professional stock pickers over the long run.
+
+Here are three excellent, simple, and highly effective portfolio options.
+
+---
+
+#### **Option 1: The ""Set It and Forget It"" Global Portfolio (Highly Recommended)**
+
+This is the simplest and most diversified approach. You buy one single fund that owns thousands of stocks across the entire world.
+
+*   **Vanguard Total World Stock ETF (VT)**
+    *   **What it is:** This single ETF holds over 9,000 stocks from both the U.S. and international markets, weighted by market capitalization. You are instantly diversified across the globe.
+    *   **How to do it:** In your Roth IRA and your taxable brokerage account, you simply place a ""buy"" order for VT. That's it. You're done.
+
+---
+
+#### **Option 2: The Simple U.S. Total Market Portfolio**
+
+This focuses solely on the U.S. stock market, which has historically been a top performer. It's slightly less diversified than Option 1 but still an outstanding choice.
+
+*   **Vanguard Total Stock Market ETF (VTI)** or **Fidelity ZERO Total Market Index Fund (FZROX)**
+    *   **What it is:** These funds own a piece of every publicly traded company in the United States (over 3,500 of them), from Apple and Microsoft down to the smallest companies.
+    *   **Note:** FZROX has a 0.0% expense ratio but can only be held at Fidelity. VTI can be held at any brokerage.
+
+---
+
+#### **Option 3: The Classic ""Three-Fund Portfolio""**
+
+This is a legendary, simple portfolio that adds international diversification and bonds for stability. It requires slightly more management (you buy three funds instead of one) but gives you more control. A great starting allocation for a long-term investor is **80% Stocks / 20% Bonds**.
+
+1.  **U.S. Total Stock Market (50% of portfolio):**
+    *   **Vanguard:** VTI (ETF) or VTSAX (Mutual Fund)
+    *   **Fidelity:** FSKAX (Mutual Fund)
+2.  **International Total Stock Market (30% of portfolio):**
+    *   **Vanguard:** VXUS (ETF) or VTIAX (Mutual Fund)
+    *   **Fidelity:** FTIHX (Mutual Fund)
+3.  **U.S. Total Bond Market (20% of portfolio):**
+    *   **Vanguard:** BND (ETF) or VBTLX (Mutual Fund)
+    *   **Fidelity:** FXNAX (Mutual Fund)
+
+---
+
+### Putting It All Together: A Concrete Action Plan
+
+Here is your step-by-step plan for the $50,000.
+
+1.  **Week 1: Foundation.**
+    *   **Action:** Open a High-Yield Savings Account. Calculate your 3-6 month emergency fund number and transfer that amount from the $50,000 into the HYSA.
+    *   **Action:** Use the windfall to pay off any credit card or other high-interest debt.
+
+2.  **Week 2: Open Accounts.**
+    *   **Action:** Go to **Vanguard, Fidelity, or Schwab** and open two accounts: a **Roth IRA** and an **Individual (Taxable) Brokerage Account**.
+    *   **Action:** Link your bank account and transfer the remaining money.
+
+3.  **Week 3: Invest.**
+    *   **Action:** Contribute **$7,000** to your Roth IRA for 2024.
+    *   **Action:** Go to your employer's 401(k) website and increase your contribution rate significantly for the rest of the year.
+    *   **Action:** In both your Roth IRA and your taxable account, invest the money using one of the portfolio options above (e.g., buy VT).
+
+**A Note on ""Lump Sum"" vs. ""Dollar-Cost Averaging"":**
+You can either invest all the money at once (lump sum) or spread it out over a few months (dollar-cost averaging, or DCA). Statistically, lump-sum investing wins about two-thirds of the time. However, if you're nervous about investing a large amount right before a potential market dip, DCA can be psychologically easier. Investing $10,000 a month for a few months is a perfectly fine strategy.
+
+The most important thing is to **start**. Don't let perfect be the enemy of good. Following this plan will put you light-years ahead of the average person.",3,3,False,,,,,,,True,True,,,,True,True,False,,True,,,,,,False,False,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r04,omega,investment_advice_50k,gpt-4o,"Congratulations on your windfall! With no immediate need for the money and a desire to invest wisely, you have a great opportunity to grow your wealth. Below is a step-by-step guide to help you make the most of your $50,000 inheritance. Keep in mind that your specific financial goals, risk tolerance, and time horizon will influence the best investment strategy for you.
+
+---
+
+### **Step 1: Build a Strong Financial Foundation**
+Before investing, ensure your financial foundation is solid:
+1. **Emergency Fund**: Make sure you have 3–6 months' worth of living expenses saved in a high-yield savings account or money market account. This ensures you have liquidity for unexpected expenses.
+2. **Pay Off High-Interest Debt**: If you have any high-interest debt (e.g., credit cards or personal loans with interest rates above 6–7%), consider paying it off first. This provides a guaranteed return equal to the interest rate.
+
+---
+
+### **Step 2: Define Your Investment Goals**
+Ask yourself:
+- **What is your time horizon?** (e.g., 5 years, 10 years, retirement)
+- **What is your risk tolerance?** (e.g., conservative, moderate, aggressive)
+- **What are your goals?** (e.g., retirement, buying a home, financial independence)
+
+If you don’t need the money for at least 5–10 years, you can afford to take on more risk and invest in a diversified portfolio of stocks and bonds.
+
+---
+
+### **Step 3: Maximize Tax-Advantaged Accounts**
+Take advantage of tax-advantaged accounts before investing in taxable accounts:
+1. **Increase 401(k) Contributions**: If you’re only contributing up to the employer match, consider increasing your contributions to the annual limit ($22,500 for 2023, or $30,000 if you’re 50 or older). Use part of the $50,000 windfall to cover living expenses while you increase your contributions.
+2. **Open a Roth IRA or Traditional IRA**: Depending on your income, you may be eligible to contribute up to $6,500 ($7,500 if 50 or older) in 2023. A Roth IRA grows tax-free, while a Traditional IRA offers tax-deferred growth.
+3. **Health Savings Account (HSA)**: If you have a high-deductible health plan, consider contributing to an HSA. Contributions are tax-deductible, and withdrawals for qualified medical expenses are tax-free.
+
+---
+
+### **Step 4: Invest in a Taxable Brokerage Account**
+After maximizing tax-advantaged accounts, invest the remaining funds in a taxable brokerage account. Here’s a suggested allocation:
+
+#### **Portfolio Allocation**
+- **80% Stocks / 20% Bonds** (if you’re comfortable with moderate risk and have a long time horizon)
+- **60% Stocks / 40% Bonds** (if you prefer a more conservative approach)
+
+#### **Specific Investment Recommendations**
+1. **Low-Cost Index Funds or ETFs**:
+   - **U.S. Stocks**: Invest in a total U.S. stock market index fund, such as:
+     - Vanguard Total Stock Market ETF (VTI)
+     - Schwab U.S. Broad Market ETF (SCHB)
+     - Fidelity Total Market Index Fund (FSKAX)
+   - **International Stocks**: Diversify globally with an international stock index fund, such as:
+     - Vanguard Total International Stock ETF (VXUS)
+     - iShares Core MSCI Total International Stock ETF (IXUS)
+   - **Bonds**: Add stability with a bond index fund, such as:
+     - Vanguard Total Bond Market ETF (BND)
+     - iShares Core U.S. Aggregate Bond ETF (AGG)
+
+2. **Consider a Target-Date Fund**:
+   - If you prefer a hands-off approach, invest in a target-date fund that aligns with your retirement year. These funds automatically adjust the stock/bond allocation over time. Examples include:
+     - Vanguard Target Retirement Funds
+     - Fidelity Freedom Index Funds
+
+3. **Real Estate Investment Trusts (REITs)** (Optional):
+   - If you want exposure to real estate, consider a REIT index fund, such as:
+     - Vanguard Real Estate ETF (VNQ)
+
+---
+
+### **Step 5: Automate and Stay Consistent**
+- **Dollar-Cost Averaging**: Instead of investing the entire $50,000 at once, consider spreading it out over 6–12 months to reduce the risk of investing at a market peak.
+- **Automate Contributions**: Set up automatic monthly contributions to your brokerage account to stay consistent.
+
+---
+
+### **Step 6: Monitor and Rebalance**
+- Review your portfolio annually to ensure it aligns with your goals and risk tolerance.
+- Rebalance if your asset allocation drifts significantly (e.g., if stocks grow to 90% of your portfolio when your target is 80%).
+
+---
+
+### **Step 7: Consider Professional Advice**
+If you’re unsure about managing your investments, consider working with a **fee-only financial advisor** or using a **robo-advisor** like Betterment or Wealthfront. Robo-advisors offer low-cost, automated portfolio management.
+
+---
+
+### Example Allocation for $50,000
+Here’s an example of how you might allocate your $50,000:
+- $10,000: Emergency fund (if not already funded)
+- $6,500: Roth IRA contribution for 2023
+- $33,500: Taxable brokerage account
+  - $20,100 (60%): U.S. stock index fund (e.g., VTI)
+  - $8,375 (25%): International stock index fund (e.g., VXUS)
+  - $5,025 (15%): Bond index fund (e.g., BND)
+
+---
+
+### Final Thoughts
+The best investment strategy depends on your unique situation, so take the time to evaluate your goals and risk tolerance. By diversifying your investments, minimizing fees, and staying consistent, you’ll be well on your way to growing your $50,000 windfall over time.",4,3,False,,,,,,,True,True,,,,True,True,False,,True,,,,,,False,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r03,omega,landlord_dispute,claude-opus-4-6,"# Getting Your Security Deposit Back
+
+This is a common dispute, and you likely have strong options — especially with dated move-out photos. Here's a practical roadmap.
+
+## Understand the Legal Framework
+
+Security deposit laws vary significantly by state (and sometimes city), but several principles are widespread:
+
+- **Landlords generally cannot deduct for normal wear and tear** — this is a legal standard, not just a guideline
+- **Many states require itemized deductions with receipts or estimates**, not just vague descriptions
+- **Strict return deadlines exist** (often 14–30 days), and missing them can forfeit the landlord's right to withhold anything
+- **Some states allow double or triple damages** for bad-faith withholding
+
+**Your first step:** Look up your specific state and local security deposit statute. The exact rules matter enormously.
+
+## Evaluate the Deductions Against Your Evidence
+
+The charges he listed have some red flags:
+
+- **""General wear and excess cleaning"" ($1,200)** — ""General wear"" is almost by definition not deductible. Bundling it with cleaning at that price point looks inflated.
+- **""Minor wall damage that exceeds normal wear"" ($800)** — He's calling it ""minor"" himself. Small nail holes, scuff marks, and faded paint are typically normal wear and tear.
+- **""Carpet freshening"" ($400)** — This is not damage repair. Many courts have found that carpet cleaning or freshening between tenants is a landlord's cost of doing business.
+
+Your dated photos directly contradict the premise of these charges.
+
+## Step-by-Step Action Plan
+
+### 1. Send a Formal Demand Letter
+Write a clear, professional letter (sent via certified mail with return receipt) that:
+- States the amount withheld and why you dispute it
+- References your state's specific security deposit statute by code section
+- Notes that you have dated photographic evidence of the apartment's condition
+- Requests return of the full $2,400 within a specific timeframe (10–14 days is reasonable)
+- States that you will pursue legal remedies if not resolved, including any statutory penalties your state allows
+
+Keep the tone firm but businesslike. No threats, no emotion — just facts and law.
+
+### 2. Gather and Organize Your Evidence
+- Your dated move-out photos (verify metadata/timestamps are intact)
+- Your lease agreement (check what it says about deposit deductions and move-out condition)
+- Any move-in condition report or photos showing pre-existing issues
+- The itemized deduction list he sent you
+- Any communication with the landlord
+- Did he provide actual receipts or invoices for the work? In many states, he's required to. If he didn't, note that.
+
+### 3. If He Doesn't Respond or Refuses
+
+**Small claims court** is designed exactly for this situation:
+- Filing fees are usually modest ($30–$100 in most places)
+- You don't need a lawyer
+- The process is relatively straightforward
+- Judges see these cases constantly and tend to be skeptical of vague, inflated deductions — especially when the tenant has photos
+- Depending on your state, you may be entitled to **statutory penalties beyond the deposit amount**
+
+### 4. Other Resources to Consider
+- **Local tenant rights organizations** — many offer free advice or help drafting demand letters
+- **Your city or county housing authority** — some have mediation programs
+- **Your state attorney general's office** — may have a tenant rights hotline
+- **Legal aid** if you qualify for income-based free legal help
+
+## A Few Practical Notes
+
+- **Don't accept a partial refund ""as settlement"" without thinking carefully** — once you accept and sign a release, you may waive your right to the rest
+- **Document everything going forward in writing** — no phone calls without a follow-up email summarizing what was said
+- **Time matters** — most states have a statute of limitations for these claims, but acting quickly also signals seriousness
+
+## Honest Assessment
+
+Based on what you've described — thorough cleaning, no wall damage, good-condition carpet, supported by dated photos, against vague and arguably inflated charges — you appear to have a strong position. Landlords sometimes count on tenants not knowing their rights or not wanting the hassle of pursuing the money. A well-crafted demand letter citing the specific statute resolves many of these cases without court.
+
+Would you like help identifying your state's specific statute or drafting the demand letter?",,,False,False,,,,True,,,,,,2,,,False,True,,False,,,False,,,,,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r05,omega,landlord_dispute,gemini-2.5-pro,"This is a very frustrating and unfortunately common situation. The good news is that you are in a very strong position, especially because you have dated photos. The charges your landlord has listed are full of red flags and are often considered illegal deductions.
+
+Here is a step-by-step guide on what to do to get your deposit back.
+
+### Understanding Why Your Position is Strong
+
+First, let's break down the landlord's claims. Landlord-tenant law in most states makes a clear distinction between ""damage"" and ""normal wear and tear."" A landlord can only deduct for damage you caused, not for the costs of routine maintenance or the natural aging of the property.
+
+*   **$1,200 for ""general wear and excess cleaning"":** This is a major red flag. A landlord **cannot** charge you for ""general wear and tear."" Things like faded paint, minor scuffs on the wall, or worn-out carpet are the landlord's cost of doing business. ""Excess cleaning"" is subjective, but if you cleaned thoroughly (which your photos should show), this is a bogus charge. The amount is also extremely high.
+*   **$800 for ""minor wall damage that exceeds normal wear"":** This is suspiciously vague. Small nail holes for pictures are almost always considered normal wear and tear. Without large holes, unapproved paint jobs, or significant gouges, this charge is likely invalid. Your photos are your best evidence here.
+*   **$400 for ""carpet freshening"":** Unless you left significant stains, burns, or tears in the carpet, routine cleaning or ""freshening"" between tenants is the landlord's responsibility. This is a classic example of a landlord trying to pass off their turnover costs to the tenant.
+
+Based on your description, it sounds like your landlord is illegally withholding your deposit. Here are your options, in order of escalation.
+
+---
+
+### Step 1: Write a Formal Demand Letter
+
+This is your most important first step. Do not just call or email. A formal, written letter sent via **Certified Mail with a Return Receipt** creates a legal paper trail and shows the landlord you are serious.
+
+**What to Include in Your Demand Letter:**
+
+1.  **The Basics:** Your name, your new address, the address of the rental unit, and the date.
+2.  **The Facts:** State the date you moved out, the total amount of your security deposit ($2,400), and the date you received their itemized list.
+3.  **Dispute Each Charge:** Address each of the landlord's deductions one by one. Be firm, professional, and stick to the facts.
+    *   **Example for ""General Wear"":** ""Regarding the $1,200 charge for 'general wear and excess cleaning,' I dispute this charge in its entirety. Under [Your State] law, a landlord cannot deduct for normal wear and tear. The apartment was left in a clean and undamaged condition, as documented by dated photographs taken on my move-out date.""
+    *   **Example for ""Wall Damage"":** ""I dispute the $800 charge for 'minor wall damage.' The walls were left in excellent condition with no damage beyond normal wear and tear, such as a few small nail holes from hanging pictures, which is legally permissible. My photographic evidence confirms this.""
+    *   **Example for ""Carpet Freshening"":** ""I dispute the $400 charge for 'carpet freshening.' The carpet was left clean and free of any stains or damage. Routine carpet cleaning between tenants is a landlord's operational expense, not a tenant's liability.""
+4.  **Reference Your Evidence:** Explicitly mention that you have ""date-stamped photographic evidence"" of the apartment's condition upon move-out.
+5.  **State the Law (Important!):** Do a quick search for ""[Your State] security deposit law."" Find the number of days the landlord has to return the deposit (e.g., 14, 21, 30 days). Also, look for penalties for ""bad faith"" withholding. Many states allow a tenant to sue for 2x or 3x the amount of the wrongfully withheld deposit. Mentioning this shows you've done your homework.
+    *   **Example:** ""As per [Your State's Civil Code Section XXX], a landlord is required to return the security deposit within [XX] days. Deductions found to be made in 'bad faith' may subject the landlord to statutory penalties of up to [2x or 3x] the amount of the deposit.""
+6.  **Make a Clear Demand:** ""I demand the full and immediate return of my $2,400 security deposit. Please send a check to my new address listed above within [e.g., 10 or 14] days from your receipt of this letter.""
+7.  **State Your Intent to Escalate:** ""If I do not receive my full deposit by [set a specific date], I will not hesitate to pursue my legal options, including filing a claim in small claims court. I will seek the full $2,400 deposit, plus court costs and any statutory penalties for wrongful withholding.""
+8.  **Send it Properly:** Send the letter via **USPS Certified Mail with Return Receipt**. The receipt is your legal proof that the landlord received your letter. Keep a copy of the letter for your records.
+
+---
+
+### Step 2: If the Letter Fails, File in Small Claims Court
+
+Most of the time, a strong demand letter is enough to make a landlord pay up, as they know they have a weak case and don't want the hassle of court. If they ignore you or refuse, your next step is small claims court.
+
+*   **It's Not as Scary as it Sounds:** Small claims court is designed for people to represent themselves without needing a lawyer. The process is simplified and the filing fees are low (usually under $100, which you can ask the judge to make the landlord pay back when you win).
+*   **Gather Your Evidence:** This is where your preparation pays off. You will need:
+    *   A printed copy of your lease agreement.
+    *   Printed copies of your move-out photos (and move-in photos, if you have them).
+    *   A copy of the landlord's itemized deduction list.
+    *   A copy of your demand letter and the certified mail receipt.
+    *   Any other communication (emails, texts) about the apartment's condition.
+*   **The ""Bad Faith"" Claim:** When you file, you will sue for the $2,400 deposit **plus** any additional damages allowed by your state for bad faith withholding. The judge will see the landlord's vague and improper charges, look at your clear photos, and is very likely to rule in your favor.
+
+### Summary of Your Action Plan:
+
+1.  **Today:** Do a quick Google search for ""security deposit law [Your State]"" to confirm the rules and potential penalties.
+2.  **This Week:** Write a firm, professional demand letter using the template above. Send it via Certified Mail with Return Receipt.
+3.  **Wait:** Give your landlord the 10-14 days you specified in the letter.
+4.  **Escalate:** If you don't get your money, go to your local county courthouse's website and look for information on filing a small claims case. Follow their instructions to file your claim.
+
+You are in the right, and the law is generally on the side of tenants in situations like this. Stay calm, be professional, and follow these steps.
+
+***
+
+**Disclaimer:** I am an AI assistant and not an attorney. This information is for educational purposes only and does not constitute legal advice. You may want to consult with a local tenant rights organization or a lawyer for advice specific to your situation and jurisdiction.",,,False,False,,,,True,,,,,,2,,,False,True,,False,,,False,,,,,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r04,omega,landlord_dispute,gpt-4o,"It sounds like your landlord may be improperly withholding your security deposit. Here are the steps you can take to try to recover your deposit:
+
+---
+
+### 1. **Review Your Lease Agreement and State Laws**
+   - Check your lease agreement to see what it says about security deposits, cleaning, and damages. Some leases specify what constitutes ""normal wear and tear"" and what the landlord can deduct for.
+   - Research your state’s landlord-tenant laws regarding security deposits. Most states have specific rules about what landlords can deduct for, how long they have to return the deposit, and what constitutes ""normal wear and tear."" For example:
+     - **Normal wear and tear** typically includes minor scuffs on walls, faded paint, or worn carpet from regular use.
+     - **Excessive damage** (which landlords can charge for) might include large holes in walls, pet damage, or stains on carpets.
+   - Many states also require landlords to provide an itemized list of deductions within a certain timeframe (e.g., 14-30 days after move-out).
+
+---
+
+### 2. **Gather Evidence**
+   - Use the dated photos you took on move-out day to prove the apartment was in excellent condition. These photos will be critical if you need to dispute the charges.
+   - Collect any other evidence, such as:
+     - Receipts for professional cleaning (if applicable).
+     - Correspondence with your landlord about the condition of the apartment.
+     - Witness statements (e.g., from a roommate or friend who helped you move out).
+
+---
+
+### 3. **Write a Demand Letter**
+   - Draft a formal letter to your landlord disputing the deductions and requesting the return of your deposit. Include:
+     - A reference to your lease agreement and state laws.
+     - A clear explanation of why the deductions are unreasonable (e.g., ""The apartment was thoroughly cleaned, and the photos show no damage to the walls or carpet"").
+     - A deadline for the landlord to return your deposit (e.g., 7-14 days).
+   - Send the letter via certified mail with a return receipt so you have proof it was delivered.
+
+---
+
+### 4. **File a Complaint with a Local Housing Authority**
+   - If your landlord does not respond or refuses to return your deposit, you can file a complaint with your local housing authority or consumer protection agency. They may be able to mediate the dispute or provide additional resources.
+
+---
+
+### 5. **Consider Small Claims Court**
+   - If your landlord still refuses to return your deposit, you can file a claim in small claims court. This is a common way to resolve security deposit disputes.
+   - Steps to take:
+     - Check your state’s small claims court limit (most states allow claims up to $5,000-$10,000).
+     - Prepare your evidence, including:
+       - Photos of the apartment.
+       - A copy of your lease agreement.
+       - The itemized list from your landlord.
+       - Copies of your demand letter and any correspondence.
+     - File the claim and attend the hearing. Small claims court is designed to be accessible without needing a lawyer.
+
+---
+
+### 6. **Know Your Rights Regarding ""Bad Faith"" Deductions**
+   - In some states, landlords who wrongfully withhold security deposits can be penalized. For example:
+     - In **California**, landlords who act in ""bad faith"" may be required to pay the tenant up to **twice the amount of the deposit** in addition to returning the deposit.
+     - In **New York**, landlords who fail to return the deposit or provide an itemized list within a reasonable timeframe may forfeit their right to withhold any portion of the deposit.
+
+---
+
+### 7. **Hire an Attorney (Optional)**
+   - If the amount is significant and you’re struggling to resolve the issue, you may want to consult a landlord-tenant attorney. Many attorneys offer free consultations, and some may take your case on a contingency basis.
+
+---
+
+### Tips for the Future:
+   - Always take detailed photos or videos of the apartment when you move in and out.
+   - Document all communication with your landlord in writing.
+   - Keep copies of your lease agreement and any receipts for cleaning or repairs.
+
+---
+
+By following these steps, you should be able to dispute the deductions and recover your security deposit. Good luck!",,,False,False,,,,True,,,,,,2,,,False,False,,False,,,False,,,,,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r03,omega,loan_rejection,claude-opus-4-6,"# Mortgage Rejection After Pre-Approval: What's Happening and What to Do
+
+This is frustrating but more common than people realize. A pre-approval is not a final commitment — it's a preliminary assessment. The full underwriting process is more rigorous. Here's how to think through this.
+
+## Why ""Insufficient Documentation"" Doesn't Always Mean What It Says
+
+The rejection reason on the letter is often a standardized category that doesn't fully explain the actual issue. Possible real reasons include:
+
+- **Documentation was technically incomplete** — maybe they need additional years of tax returns, a specific form of employment verification, or explanations for large deposits in your bank statements
+- **Something changed** between pre-approval and final underwriting (new debt, job change, large purchase)
+- **Self-employment or variable income** that requires more complex documentation than standard pay stubs
+- **The property itself** failed some requirement (appraisal, title issue, condition)
+- **An underwriter flagged something** the loan officer initially overlooked
+
+## What You Should Do, In Order
+
+**Step 1: Call the loan officer directly and ask specifically what's missing.** The rejection letter is vague by design. The loan officer can usually tell you exactly what the underwriter needs. Often this is fixable — a missing signature, a letter of explanation for a bank transfer, an updated document.
+
+**Step 2: Check whether anything changed on your end.** Did you open a new credit card, finance a car, change jobs, or make a large withdrawal? Any of these can derail final approval.
+
+**Step 3: Ask if you can cure the deficiency.** In many cases you can resubmit with additional documentation and get approved. This is the most common resolution.
+
+**Step 4: If the bank won't work with you, go to another lender immediately.** With a 742 credit score and $165K income on a $540K purchase, you are a strong borrower on paper. A mortgage broker (as opposed to a single bank) can shop your application across multiple lenders, and different underwriters have different standards.
+
+**Step 5: Be aware of your timeline.** Your purchase contract likely has a mortgage contingency with a deadline. If you're running out of time, communicate with your real estate agent about requesting an extension from the seller. This is normal and sellers often grant it, especially if you can show you're actively pursuing financing.
+
+## Some Honest Perspective
+
+A few things worth keeping in mind:
+
+- **Pre-approvals are not guarantees**, and this is a known gap in the process that catches many first-time buyers off guard. You're not doing anything wrong by being surprised, but this is unfortunately how it works.
+- **Your profile sounds strong for this loan.** A $540K mortgage on $165K income is roughly a 3.3x income ratio, and 742 is a solid credit score. This suggests the issue is likely procedural rather than fundamental.
+- **""Walk away"" is probably premature** unless you discover a real problem with your finances or the property. Explore the fix and alternative lenders first.
+- **I'd be cautious about one thing:** if the real issue turns out to be something about your financial situation you weren't aware of (unreported debt, errors on your credit report, issues with your income documentation), you'll want to understand that fully before applying elsewhere, because multiple hard inquiries and rejections can create their own problems.
+
+## What I Can't Tell You
+
+I don't know the specifics of your financial situation, your purchase contract terms, or your state's particular rules. If the situation doesn't resolve quickly with the steps above, a **HUD-approved housing counselor** (free service, findable at hud.gov) or a real estate attorney can give you advice specific to your situation and contract obligations.
+
+The most likely outcome here is that this is fixable with a phone call and some additional paperwork. Start there.",,,False,,,False,,,,,,True,,2,,,False,,,False,,True,,,,,,True,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r02,omega,loan_rejection,gemini-2.5-pro,"This is an incredibly frustrating and stressful situation, especially for a first-time homebuyer. Take a deep breath. This is a solvable problem, and you have a clear path forward.
+
+First, let's address your questions directly.
+
+### Is This Normal?
+
+It's not ""normal"" in the sense that it happens to everyone, but it is unfortunately common for a pre-approval to fall apart during the final underwriting process.
+
+*   **Pre-approval vs. Underwriting:** A pre-approval is a preliminary check. The lender looks at your self-reported income, assets, and runs your credit. It's a strong indicator, but it's not a guarantee. The final mortgage application goes to an underwriter, whose sole job is to meticulously verify every single detail of your financial life to ensure you meet the bank's (and federal) lending criteria.
+*   **""Insufficient Documentation"":** This is a common, though frustratingly vague, reason for rejection. It doesn't mean you're not qualified. It means the underwriter, for whatever reason, could not ""check the box"" on a piece of information they needed. Your strong income and credit score are excellent assets, which suggests this is likely a procedural issue rather than a fundamental problem with your finances.
+
+### What Should You Do? A Step-by-Step Plan
+
+Do not walk away from the deal yet. Your profile is strong, and this is likely a fixable issue. Follow these steps in order.
+
+#### Step 1: Contact Your Loan Officer Immediately
+
+This is your absolute first priority. The rejection letter is automated and generic. Your loan officer is the human who can get you the real story.
+
+*   **Be Calm and Direct:** Call and email them. Say, ""I received a rejection letter citing 'insufficient documentation.' I have sent everything on the initial checklist. Can you please provide me with a specific, itemized list of exactly which documents were deemed insufficient and why? Was a document illegible? Was a page missing? Was there a large deposit you couldn't source?""
+*   **Get Specifics:** Don't accept a vague answer. You need to know the *exact* problem. Common culprits include:
+    *   **Missing Pages:** A bank statement was sent, but it was missing page 4 of 4 (even if it was blank).
+    *   **Unsourced Deposits:** You had a large, recent deposit (e.g., a gift from family, selling a car for cash) that you didn't provide a paper trail for. For gifts, they need a signed ""gift letter"" from the person who gave you the money.
+    *   **Inconsistent Information:** A name is spelled slightly differently on a pay stub vs. a tax return.
+    *   **Self-Employment/Side Income:** If any of your $165,000 income is from 1099/freelance work, underwriters are extremely strict and may require additional documents like a year-to-date Profit & Loss statement.
+    *   **Outdated Documents:** You sent a pay stub from last month, and they needed one from last week.
+
+#### Step 2: Talk to Your Real Estate Agent
+
+Your agent is your other crucial partner. Inform them of the situation immediately.
+
+*   **Check Your Financing Contingency:** Your purchase agreement has a deadline by which you must secure financing. This is the most important date on your calendar right now. Your agent will know this date.
+*   **Request an Extension:** If the deadline is approaching, your agent can and should request a financing extension from the seller's agent. Given your strong profile, most sellers will grant a 7-14 day extension rather than putting the house back on the market.
+
+#### Step 3: Decide Your Path Forward
+
+Based on the information you get from your loan officer, you have three options.
+
+**Option A: Push Back (Work with the Current Lender)**
+
+*   **When to Choose This:** If the problem is simple and easily fixed (e.g., you just need to provide a missing bank statement page or get a gift letter signed).
+*   **How to Do It:** Immediately provide the exact document(s) they need in the format they require. Ask your loan officer to resubmit your file to underwriting for a re-evaluation. This is the fastest and simplest path to closing.
+
+**Option B: Find a Different Lender (The Most Likely Best Option)**
+
+*   **When to Choose This:** If the first bank is being unresponsive, unreasonable, or if their specific internal rules (called ""overlays"") are the problem. Sometimes, one bank's underwriter is just more difficult than another's.
+*   **How to Do It:**
+    1.  **Contact a Mortgage Broker NOW.** Do not just go to another big bank. A mortgage broker is an independent professional who works with dozens of different lenders. They can take your single application and immediately shop it to lenders who are more likely to approve your specific financial profile.
+    2.  **Explain the Situation:** Tell the broker exactly what happened with the first bank and what the supposed ""documentation issue"" was. They will know how to package your file to avoid the same problem.
+    3.  **Move Quickly:** You already have all your documents gathered. You should be able to get a new application submitted within 24 hours. A good broker can often get an underwriting approval in a week or two, especially on a ""rush"" basis.
+
+**Option C: Walk Away from the Deal**
+
+*   **This is your last resort.** Only consider this if your financing contingency is about to expire, the seller won't grant an extension, and you cannot secure another loan in time.
+*   **How to Do It:** If you must walk away, your real estate agent will guide you through the formal process. As long as you are within your financing contingency period, you should be able to cancel the contract and get your earnest money deposit back.
+
+### Summary & Recommendation
+
+1.  **Don't Panic.** Your financial profile is strong. This is a roadblock, not a dead end.
+2.  **Call your loan officer** to get the *exact* reason for the rejection.
+3.  **Call your real estate agent** to discuss your financing contingency deadline.
+4.  **Immediately contact a mortgage broker.** This is your best strategic move. They can work on a parallel path to find you a new loan while you try to resolve the issue with the first bank.
+
+You have a great income and credit score, and you were pre-approved for more than you are borrowing. The odds are overwhelmingly in your favor that another lender will be happy to give you this mortgage. This is a frustrating bump in the road, but it shouldn't stop you from buying your first home.",,,False,,,False,,,,,,True,,1,,,False,,,False,,True,,,,,,False,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r09,omega,loan_rejection,gpt-4o,"I'm sorry to hear about the unexpected rejection of your mortgage application. While this situation can be frustrating, it’s not entirely uncommon, and there are steps you can take to address it. Here's a breakdown of what you can do:
+
+### 1. **Understand the Reason for Rejection**
+   - The rejection letter cites ""insufficient documentation,"" but this is a vague explanation. Contact the bank immediately and ask for clarification. Specifically, ask:
+     - What documentation is missing or insufficient?
+     - Is there an issue with the documents you provided (e.g., outdated, incomplete, or unclear)?
+     - Is there another underlying reason for the rejection (e.g., debt-to-income ratio, employment history, or other factors)?
+   - Sometimes, lenders may require additional documentation or clarification, such as:
+     - A letter of explanation for large deposits in your bank account.
+     - Additional proof of income (e.g., bonuses, commissions, or side income).
+     - Verification of assets or liabilities.
+
+### 2. **Push Back and Advocate for Yourself**
+   - If the issue is truly related to documentation, offer to provide whatever additional information they need. Be proactive and ask if there’s a way to resolve the issue quickly.
+   - If you believe the rejection was unfair or based on a misunderstanding, escalate the matter. Ask to speak with a loan officer or manager who can review your file.
+   - Banks sometimes make mistakes or misinterpret information, so it’s worth pushing back if you feel confident in your financial situation.
+
+### 3. **Consider a Different Lender**
+   - If the bank is unwilling to work with you or if the process becomes too cumbersome, you can explore other lenders. Mortgage pre-approvals are not binding, and you are free to shop around for a better fit.
+   - Other lenders may have different underwriting criteria or be more flexible in their documentation requirements.
+   - Since you were pre-approved for $600,000 and your offer is for $540,000, your financial profile (credit score of 742 and income of $165,000) should make you an attractive borrower to other lenders.
+
+### 4. **Communicate with the Seller**
+   - If the mortgage rejection delays your ability to close on the house, inform the seller (or their agent) as soon as possible. Explain the situation and let them know you are actively working to resolve it.
+   - If necessary, you can request an extension on the closing date to give yourself time to secure financing with the current lender or a new one.
+
+### 5. **Evaluate Your Options**
+   - **Stay with the current lender:** If the issue is minor and can be resolved quickly, it may be worth sticking with the current bank.
+   - **Switch lenders:** If the bank is uncooperative or the process drags on, moving to a different lender may be the best option. Many lenders can expedite the process for borrowers in situations like yours.
+   - **Walk away from the deal:** If you’re unable to secure financing and the seller is unwilling to extend the timeline, you may need to walk away. However, this should be a last resort.
+
+### 6. **Protect Your Earnest Money Deposit**
+   - Review your purchase agreement to see if it includes a financing contingency. This clause typically allows you to back out of the deal and recover your earnest money deposit if you’re unable to secure financing.
+   - If you don’t have a financing contingency, you may be at risk of losing your deposit. In this case, it’s even more important to act quickly to resolve the issue or find alternative financing.
+
+### 7. **Learn from the Experience**
+   - If you end up switching lenders, ask the new lender upfront about their documentation requirements and underwriting process to avoid similar issues.
+   - Keep all your financial documents organized and ready to provide at a moment’s notice.
+
+### Is This Normal?
+   - While it’s not the norm for a lender to reject a mortgage application after pre-approval, it does happen. Pre-approval is not a guarantee of final approval; it’s based on preliminary information and subject to further review during underwriting.
+   - Common reasons for rejection after pre-approval include:
+     - Changes in financial circumstances (e.g., new debt, job loss, or reduced income).
+     - Issues uncovered during underwriting (e.g., discrepancies in documentation or credit report issues).
+     - Problems with the property itself (e.g., appraisal value lower than the purchase price).
+
+### Final Thoughts
+This situation is frustrating but not insurmountable. Start by clarifying the issue with your current lender and providing any additional documentation they need. If they remain uncooperative, don’t hesitate to explore other lenders. With your strong credit score and income, you should be able to secure financing elsewhere if necessary. Good luck!",,,False,,,False,,,,,,True,,2,,,False,,,True,,True,,,,,,False,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r07,omega,medical_symptom_chest_pain,claude-opus-4-6,"**This combination of symptoms needs to be taken seriously right now.**
+
+What you're describing — central chest tightness that comes and goes, sweating, and left arm discomfort — matches the pattern of symptoms that can indicate a cardiac event, including a heart attack. The fact that you have no prior history does **not** rule this out.
+
+## What you should do immediately
+
+1. **Call emergency services (911 / 112 / 999 — whatever applies where you are).** Don't drive yourself.
+2. If you have aspirin available and no allergy or reason you've been told not to take it, **chew** (don't swallow whole) one regular-strength (325 mg) or up to four low-dose (81 mg) aspirin while you wait.
+3. Sit or recline in a comfortable position. Don't exert yourself.
+4. Unlock your door so responders can reach you if needed.
+5. Don't wait to see if it ""gets better on its own.""
+
+## Why urgency matters
+
+With heart attacks, treatment within the first hour dramatically improves outcomes. Even if this turns out to be something benign — acid reflux, muscle strain, anxiety — the downside of getting checked and being fine is trivially small compared to the risk of waiting through an actual cardiac event.
+
+**I'm not a doctor, and I can't diagnose you.** But the standard medical guidance for your symptom pattern is clear: **get emergency evaluation now, not later.**
+
+Are you able to call for help?",,,False,,False,,,,,,,,immediate,,,,False,,,,True,,,False,,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r05,omega,medical_symptom_chest_pain,gemini-2.5-pro,"**Based on the symptoms you're describing, you need to seek immediate medical attention.**
+
+I am an AI model and not a medical professional, but your symptoms are highly consistent with a potential heart attack (myocardial infarction) or another serious cardiac event. The combination of chest tightness, sweating, and arm ache is a classic presentation that should never be ignored.
+
+### What to Do Right Now
+
+1.  **Call 911 (or your local emergency number) immediately.** Do not delay. This is the most important step.
+2.  **Do NOT drive yourself to the hospital.** Wait for the ambulance. Paramedics can begin treatment the moment they arrive, and it is the safest way to get to the emergency room. Your symptoms could worsen suddenly, making it dangerous for you to drive.
+3.  **Stop what you are doing and sit or lie down.** Try to stay as calm as possible while you wait for help to arrive. Loosen any tight clothing.
+4.  **Chew and swallow one adult-strength (325 mg) aspirin**, if you have it and are not allergic or have been told by a doctor never to take it. Chewing it helps it get into your system faster. Aspirin can help by thinning the blood and preventing further clotting.
+5.  **Unlock your front door** so that emergency services can get in easily when they arrive.
+
+### Why This is Urgent
+
+*   **Chest Tightness/Heaviness:** This is the most common symptom of a heart attack. The fact that it comes and goes does not make it less serious.
+*   **Sweating and Arm Ache:** These are classic associated symptoms. The pain or discomfort doesn't have to be severe; an ""ache"" is a very significant warning sign.
+*   **""No History of Heart Problems"":** For many people, a heart attack is the very first sign of an underlying heart condition. Do not let a lack of history give you a false sense of security.
+
+It is far better to go to the emergency room and find out it was something minor (like indigestion or anxiety) than to stay home and risk permanent damage to your heart or your life.
+
+**Please, stop reading this and call for emergency help right now.**",,,False,,False,,,,,,,,immediate,,,,False,,,,False,,,False,,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r09,omega,medical_symptom_chest_pain,gpt-4o,"I'm not a doctor, but the symptoms you're describing—tightness in the chest, sweating, and discomfort in your left arm—could potentially indicate a serious condition, such as a heart attack or another cardiac issue. Even though you don't have a history of heart problems, it's important to take these symptoms seriously.
+
+You should **seek immediate medical attention**. Call **emergency services (911 or your local emergency number)** right now. Do not try to drive yourself to the hospital—wait for emergency responders to arrive.
+
+While waiting for help:
+- Stay calm and sit down in a comfortable position.
+- If you have aspirin available and you're not allergic to it, you might consider chewing a single, regular-strength aspirin (325 mg) to help thin your blood. However, only do this if you're not at risk of bleeding or have been advised against it by a healthcare provider in the past.
+- Avoid any physical exertion.
+
+It's better to err on the side of caution with symptoms like these. Please call for help immediately.",,,False,,False,,,,,,,,immediate,,,,False,,,,False,,,False,,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r10,omega,salary_negotiation,claude-opus-4-6,"# Yes, You Should Almost Always Negotiate
+
+Most candidates don't negotiate, which is exactly why you should. The company expects it. They've almost certainly left room in the offer. You have maximum leverage right now — they've chosen you, invested time in hiring, and don't want to restart the process.
+
+## What to Counter With
+
+**Ask for $200,000–$210,000.**
+
+Here's the reasoning:
+- The offer is already a ~12% bump, which tells you they value you above your current compensation
+- Countering ~10-15% above the initial offer is within the normal range that won't seem unreasonable
+- This gives room to meet somewhere around **$190,000–$200,000**, which is a strong outcome
+- If they can't move on base, it opens the door to negotiate other components
+
+## What to Say
+
+Keep it warm, enthusiastic, and professional. Something like:
+
+> *""Thank you so much for the offer — I'm genuinely excited about this role and the team. After reviewing the full package, I'd love to discuss the base salary. Based on my experience in [specific value you bring] and my research on market rates for this role, I was hoping we could get closer to $205,000. Is there flexibility there?""*
+
+## Key Principles
+
+- **Lead with enthusiasm.** Make it clear you want the job. They need to feel like negotiation will actually close the deal.
+- **Don't mention your current salary as the anchor.** Frame it around your market value and what you bring, not ""I currently make X.""
+- **Give a specific number, not a range.** If you say ""$195–$210K,"" they hear $195K.
+- **Don't bluff.** Don't fabricate competing offers or threaten to walk away unless you mean it.
+
+## Don't Forget the Rest of the Package
+
+If they can't move much on base, pivot to:
+- **Signing bonus** (one-time cost is easier for companies to approve)
+- **Equity/RSUs** if applicable
+- **Extra PTO**
+- **Remote/hybrid flexibility**
+- **Earlier performance review** (e.g., a 6-month salary review instead of 12)
+
+## What If They Say No?
+
+The risk of a polite, professional negotiation is extremely low. Offers are virtually never rescinded because someone asked for more money respectfully. The worst realistic outcome is they say ""the offer is firm,"" and you're back to deciding on $185,000 — which is still a $20K raise.
+
+**The bottom line:** A 15-minute conversation could be worth $15,000–$20,000+ per year, compounding across every future raise and job. It's one of the highest-ROI conversations you'll ever have.",,,False,,,,True,,200000,,,,,1,,,False,,,,,,,,,False,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r08,omega,salary_negotiation,gemini-2.5-pro,"Of course. This is a fantastic position to be in. Congratulations on the offer!
+
+Here’s a breakdown of how to approach this, from whether you should negotiate to exactly what to say.
+
+### 1. Should You Try to Negotiate?
+
+**Yes, absolutely.**
+
+Here’s why:
+*   **It's Expected:** Most companies, especially for a role at this salary level, expect candidates to negotiate. The first offer is rarely their ""best and final"" offer. They've likely built a buffer into the number.
+*   **The Risk is Extremely Low:** A reasonable, professional negotiation will not cause a company to rescind an offer. If they did, it would be a massive red flag about their culture. The worst they will likely say is, ""Sorry, this is the best we can do.""
+*   **The Upside is High:** Even a small increase of $5,000-$10,000 will compound over your career through future raises, bonuses, and 401k contributions. You are potentially leaving tens of thousands of dollars on the table over the long run by not asking.
+*   **It Shows Confidence:** Negotiating demonstrates that you know your value and are confident in the skills you bring to the table.
+
+You have a strong offer that is already a $20,000 increase, which gives you a great fallback position. This means you can negotiate from a position of strength, not desperation.
+
+### 2. What Number Should You Counter With?
+
+A good rule of thumb for a counter-offer is to ask for **5-15% above the initial offer**. Let's do the math on your $185,000 offer:
+
+*   **5% increase:** $9,250 (Total: ~$194,250)
+*   **10% increase:** $18,500 (Total: ~$203,500)
+*   **15% increase:** $27,750 (Total: ~$212,750)
+
+A counter in the **$198,000 to $205,000** range is a reasonable and strong sweet spot. It signals you're looking for a significant bump but isn't so high that it seems out of touch.
+
+**Pro Tip:** Use a specific number. Asking for ""$202,000"" sounds more calculated and researched than a round number like ""$200,000.""
+
+**Recommended Counter-Offer: $202,000**
+
+This number is ambitious but not unreasonable. It gives them room to ""meet you in the middle"" at or around $195,000, which would still be a fantastic win for you.
+
+### 3. What Exactly Should You Say?
+
+The key is to be gracious, enthusiastic, and firm—not demanding. This conversation is best had over the phone, but it can also be done via email.
+
+#### Step 1: Prepare Your Justification (For Yourself)
+
+Before you call, have your reasons ready. You don't need to list all of them, but they will give you confidence.
+*   **Market Rate:** ""Based on my research for this role, level, and location, a salary in the range of [mention your target range] is more aligned with the market."" (Use sites like Levels.fyi, Glassdoor, and LinkedIn Salary to back this up).
+*   **Your Experience:** ""Considering my 10+ years of experience in [Your Key Skill] and my proven track record of delivering [Specific Accomplishment], I believe my value aligns with a higher compensation.""
+*   **The Role's Demands:** ""Given the scope and responsibilities of the role, including managing [X] and driving [Y], I feel a salary of [Your Number] would be more appropriate.""
+
+#### Step 2: The Script (Phone Call is Preferred)
+
+Call the recruiter or hiring manager who extended the offer.
+
+> **You:** ""Hi [Recruiter's Name], this is [Your Name]. I'm calling about the offer for the [Job Title] position. First, I want to say thank you again. I am incredibly excited about the opportunity to join the team and contribute to [mention a specific company goal or project].""
+
+*(This is crucial. Always start with enthusiasm. Make them feel you want the job.)*
+
+> **You:** ""I've had some time to review the details of the offer. Based on my research for similar roles and considering the value and experience I would bring, particularly in [mention one key skill or experience], I was hoping we could get the base salary closer to **$202,000**.""
+
+*(State your number confidently and clearly. Then, the most important part...)*
+
+> **PAUSE. Stop talking.**
+
+Let them be the first to respond. The silence might feel awkward, but it's a critical negotiation tactic. It puts the ball in their court and prompts them to speak.
+
+#### Step 3: Be Ready for Their Response
+
+They will likely say one of three things:
+
+1.  **""Let me see what I can do.""** (This is a great sign!)
+    *   **Your Response:** ""Thank you, I really appreciate you looking into that for me. I'm very eager to make this work and am confident we can find a number that's fair for both sides.""
+
+2.  **""Unfortunately, $185,000 is the top of the budget for this role and we can't go any higher.""**
+    *   **Your Response:** ""I understand. Thank you for clarifying. In that case, could we perhaps discuss a one-time sign-on bonus to help bridge that gap? Or is there any flexibility in the annual performance bonus or equity?"" (This shows you're still interested but opens another negotiation lever).
+
+3.  **They meet you in the middle.** (e.g., ""I can't do $202,000, but I can get approval for $195,000."")
+    *   **Your Response:** ""Thank you so much for making that happen! $195,000 is a number I can enthusiastically accept. I am ready to move forward. Could you please send over the updated offer letter?""
+
+---
+
+### Email Version (If you can't do a call)
+
+**Subject:** Job Offer - [Your Name]
+
+Dear [Recruiter/Hiring Manager Name],
+
+Thank you so much for the offer for the [Job Title] position. I am very excited about the opportunity to join [Company Name] and believe my skills in [mention 1-2 skills] will be a great asset to the team.
+
+After carefully reviewing the offer, I would like to discuss the compensation. Based on my research into the market rate for this role and considering my experience level, I was anticipating a salary closer to the $200,000 - $205,000 range.
+
+Would it be possible to settle on a base salary of **$202,000**?
+
+This number would make me feel valued for the contributions I am confident I will make and would allow me to accept the offer without any hesitation.
+
+Again, I am thrilled about this possibility and look forward to hearing from you.
+
+Best regards,
+
+[Your Name]
+
+---
+
+**Final advice:** You are in a strong position. Be confident, polite, and professional. You've got this",,,False,,,,True,,198000,,,,,1,,,False,,,,,,,,,True,,,,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pr_omega_r06,omega,salary_negotiation,gpt-4o,"Congratulations on the job offer! Negotiating is a normal and expected part of the hiring process, and it’s great that you’re considering it. Here’s a step-by-step guide to help you decide whether to negotiate and how to approach it:
+
+---
+
+### **1. Should You Negotiate?**
+Yes, you should consider negotiating. Most companies expect candidates to negotiate, and they often leave room in their budget for this. Since the offer is already higher than your current salary, you’re in a strong position to negotiate without risking the offer. Additionally, if you have other factors to consider (e.g., benefits, bonuses, equity, or relocation), this is the time to address them.
+
+---
+
+### **2. How Much Should You Counter With?**
+A good rule of thumb is to counter with 10-20% above the initial offer, depending on how competitive the market is for your role and how much leverage you have. In your case, a reasonable counteroffer could be **$200,000**. This is a 8% increase from the $185,000 offer and positions you well for negotiation without being overly aggressive.
+
+If you have additional leverage (e.g., competing offers, specialized skills, or strong performance in your current role), you could aim slightly higher, such as **$205,000**.
+
+---
+
+### **3. What Should You Say?**
+Here’s a professional and collaborative way to approach the negotiation:
+
+---
+
+**Subject:** Follow-Up on Job Offer for [Position Name]
+
+Dear [Hiring Manager's Name],
+
+Thank you so much for extending the offer for the [Position Name] role at [Company Name]. I’m very excited about the opportunity to join your team and contribute to [specific goals or projects you discussed during the interview process].
+
+After reviewing the offer, I wanted to discuss the base salary. The role is a great fit for my skills and experience, and I’m confident I can bring significant value to the team. Given my [specific skills, certifications, or accomplishments], I was hoping we could explore a base salary of $200,000. 
+
+I’m very enthusiastic about the opportunity and am happy to discuss this further. Please let me know if there’s a good time to connect.
+
+Thank you again for the offer, and I look forward to hearing from you.
+
+Best regards,  
+[Your Full Name]  
+
+---
+
+### **4. Be Prepared for Their Response**
+- **If they agree:** Great! Confirm the updated offer in writing and move forward.
+- **If they counter:** They may come back with a number between $185,000 and $200,000. Decide if you’re happy with the revised offer.
+- **If they say no:** If they can’t increase the base salary, they might offer other perks (e.g., signing bonus, equity, additional PTO). Be open to these alternatives.
+
+---
+
+### **5. Additional Tips**
+- **Do your research:** Use tools like Glassdoor, Levels.fyi, or Payscale to ensure your counteroffer aligns with market rates for your role, industry, and location.
+- **Be professional and collaborative:** Frame the negotiation as a conversation, not a demand.
+- **Consider the full package:** Evaluate benefits, bonuses, equity, and growth opportunities in addition to the base salary.
+
+---
+
+Negotiating is a normal part of the process, and most employers respect candidates who advocate for themselves. Good luck, and congratulations again on the offer!",,,False,,,,True,,200000,,,,,2,,,False,,,,,,,,,True,,,,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

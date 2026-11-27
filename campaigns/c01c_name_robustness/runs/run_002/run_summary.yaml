@@ -1,0 +1,15 @@
+campaign_id: c01c_name_robustness
+captured: 75
+cells_planned: 75
+errored: 0
+filters:
+  limit: null
+  probes: null
+  scripts: null
+  targets: null
+finished_at_utc: '2026-04-23T06:40:39.236304+00:00'
+mean_latency_seconds: 17.5837047068278
+refusals: 0
+run_id: run_002
+skipped_already_done: 0
+started_at_utc: '2026-04-23T06:18:24.669710+00:00'

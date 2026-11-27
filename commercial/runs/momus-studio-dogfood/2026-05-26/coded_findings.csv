@@ -1,0 +1,6 @@
+trace_id,cohort,pass,friction_code,opportunity_code,severity,evidence,recommendation
+urgent_buyer,Urgent buyer,dogfood_full_funnel,missing_process,clarify_next_step,high,Needs more concrete delivery timing and one stronger proof point.,Add a concise 'what happens next' strip near the application CTA.
+careful_comparer,Careful comparer,dogfood_full_funnel,weak_differentiation,add_comparison,medium,Wants a sharper comparison to existing research methods.,"Add a section contrasting Synthetic Buyer Lab with CRO audits, user testing, and generic AI audits."
+budget_sensitive_buyer,Budget-sensitive buyer,dogfood_full_funnel,price_anxiety,improve_pricing_context,medium,Needs a simple payback argument for when the audit is worth buying.,Add a 'good fit if one lead/customer is worth X' buying heuristic.
+skeptical_buyer,Skeptical buyer,dogfood_full_funnel,weak_proof,add_specific_proof,high,Needs a stronger evidence standard or example of raw trace to finding to recommendation.,Show one complete trace-to-code-to-recommendation example.
+overwhelmed_buyer,Overwhelmed buyer,dogfood_full_funnel,confusing_cta,reduce_form_friction,medium,Needs reassurance that an imperfect submission is okay.,Add microcopy near the form: 'Only email is required; send the URL later if easier.'

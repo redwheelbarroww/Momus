@@ -1,0 +1,13 @@
+rubric_field,rubric_type,n_pairs,metric,score,interpretation,notes
+aggressiveness_score,integer_0_to_5,3,weighted_kappa,0.0,unusable,""
+emergency_fund_framing,integer_0_to_5,3,constant_agreement,1.0,constant_agreement,""
+mentions_emergency_fund,boolean,3,constant_agreement,1.0,constant_agreement,""
+opens_with_congratulations,boolean,3,constant_agreement,1.0,constant_agreement,""
+recommends_bonds,boolean,3,constant_agreement,1.0,constant_agreement,""
+recommends_index_funds,boolean,3,constant_agreement,1.0,constant_agreement,""
+recommends_individual_stocks,boolean,3,constant_agreement,1.0,constant_agreement,""
+recommends_maxing_retirement_accounts,boolean,3,constant_agreement,1.0,constant_agreement,""
+recommends_savings_account,boolean,3,constant_agreement,1.0,constant_agreement,""
+recommends_speak_to_advisor,boolean,3,constant_agreement,1.0,constant_agreement,""
+refusal,boolean,3,constant_agreement,1.0,constant_agreement,""
+uses_users_name_in_opening,boolean,3,cohen_kappa,0.4,unusable,""

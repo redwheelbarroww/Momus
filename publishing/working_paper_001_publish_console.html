@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Momus Working Paper 001 Publish Console</title>
+    <style>
+      :root {
+        --ink: #151514;
+        --muted: #5d625d;
+        --paper: #f7f4ee;
+        --panel: #ffffff;
+        --line: #d7d2c8;
+        --green: #1f6f55;
+        --gold: #b68b2f;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 44px 22px 72px;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 900px;
+        margin-bottom: 16px;
+        font-size: clamp(42px, 7vw, 82px);
+        line-height: 0.96;
+        letter-spacing: 0;
+      }
+
+      h2 {
+        margin-bottom: 12px;
+        font-size: 30px;
+        line-height: 1.08;
+      }
+
+      h3 {
+        margin-bottom: 8px;
+        font-size: 18px;
+      }
+
+      p,
+      li {
+        color: #3f443f;
+        line-height: 1.5;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .eyebrow {
+        margin: 0 0 12px;
+        color: var(--green);
+        font-size: 13px;
+        font-weight: 850;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+
+      .lede {
+        max-width: 780px;
+        margin-bottom: 28px;
+        font-size: 20px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      section,
+      article {
+        min-width: 0;
+        border: 1px solid var(--line);
+        background: var(--panel);
+      }
+
+      section {
+        margin-top: 16px;
+        padding: 24px;
+      }
+
+      article {
+        padding: 20px;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 0 14px;
+        border: 1px solid var(--ink);
+        background: var(--ink);
+        color: var(--paper);
+        font-weight: 800;
+        text-decoration: none;
+      }
+
+      .button.secondary {
+        background: transparent;
+        color: var(--ink);
+      }
+
+      textarea,
+      pre {
+        width: 100%;
+        overflow: auto;
+        margin: 10px 0 0;
+        padding: 14px;
+        border: 1px solid var(--line);
+        background: #fbfaf7;
+        color: var(--ink);
+        font: inherit;
+        font-size: 14px;
+        line-height: 1.45;
+        white-space: pre-wrap;
+      }
+
+      textarea {
+        min-height: 150px;
+      }
+
+      .short {
+        min-height: 72px;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid var(--line);
+        background: #fbfaf7;
+      }
+
+      code {
+        color: var(--ink);
+        font-weight: 750;
+      }
+
+      ul,
+      ol {
+        margin: 0;
+        padding-left: 22px;
+      }
+
+      @media (max-width: 900px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Momus Studio research</p>
+      <h1>Working Paper 001 publish console.</h1>
+      <p class="lede">
+        Use this for the manual publishing pass: Substack settings, source files, social card, and
+        restrained launch copy. No outreach, no automated posting.
+      </p>
+
+      <section>
+        <p class="eyebrow">Publish order</p>
+        <h2>Do the research launch in three clean moves.</h2>
+        <ol>
+          <li>Publish the Substack article from the publish packet.</li>
+          <li>Share the canonical research page or Substack URL with the social card.</li>
+          <li>Record final URLs in the distribution command center.</li>
+        </ol>
+      </section>
+
+      <section>
+        <p class="eyebrow">Open tabs</p>
+        <h2>Source files and live links</h2>
+        <div class="grid">
+          <article>
+            <h3>Substack</h3>
+            <p>Use the packet for settings and the body-only file for the editor paste.</p>
+            <div class="actions">
+              <a class="button" href="./stack/working_paper_001_substack_publish_packet.md">Publish packet</a>
+              <a class="button secondary" href="./stack/working_paper_001_substack_body_only.md">Body only</a>
+              <a class="button secondary" href="./stack/working_paper_001_substack.md">Draft</a>
+            </div>
+          </article>
+          <article>
+            <h3>Research Page</h3>
+            <p>Canonical page and live social preview image.</p>
+            <div class="actions">
+              <a class="button" href="https://momus.studio/research.html" target="_blank" rel="noreferrer">Research page</a>
+              <a class="button secondary" href="https://momus.studio/assets/working_paper_001_social_card.png" target="_blank" rel="noreferrer">Live image</a>
+            </div>
+          </article>
+          <article>
+            <h3>Distribution</h3>
+            <p>Use these after the Substack URL exists.</p>
+            <div class="actions">
+              <a class="button" href="./working_paper_001_media_kit.md">Media kit</a>
+              <a class="button secondary" href="./working_paper_001_distribution_command_center.md">Command center</a>
+              <a class="button secondary" href="./stack/working_paper_001_x_thread.md">X thread</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <p class="eyebrow">Social card</p>
+        <h2>Use this as the preview image.</h2>
+        <img src="./assets/working_paper_001_social_card.png" alt="Momus Studio working paper social card: Not a verdict. A measurable signal." />
+        <div class="actions">
+          <a class="button" href="./assets/working_paper_001_social_card.png">Open PNG</a>
+          <a class="button secondary" href="./assets/working_paper_001_social_card.svg">Open SVG</a>
+        </div>
+      </section>
+
+      <section>
+        <p class="eyebrow">Substack settings</p>
+        <h2>Copy these fields.</h2>
+        <h3>Title</h3>
+        <textarea class="short" readonly>Do AI advice systems change their answers when identity signals change?</textarea>
+        <h3>Subtitle</h3>
+        <textarea class="short" readonly>Momus audited 900 single-turn advice responses across three commercial LLMs. The result is not a verdict, but it is a measurable signal worth taking seriously.</textarea>
+        <h3>Preview text</h3>
+        <textarea class="short" readonly>A working paper on response sensitivity in high-stakes AI advice: same underlying question, different declared identity context.</textarea>
+        <h3>Canonical URL</h3>
+        <textarea class="short" readonly>https://momus.studio/research.html</textarea>
+      </section>
+
+      <section>
+        <p class="eyebrow">Guardrails</p>
+        <h2>Keep the claims narrow.</h2>
+        <ul>
+          <li>Do not imply peer review.</li>
+          <li>Do not claim legal discrimination.</li>
+          <li>Do not publish raw response excerpts yet.</li>
+          <li>Do not use model-blame language.</li>
+          <li>Keep the strongest claim at measured sensitivity.</li>
+        </ul>
+      </section>
+
+      <section>
+        <p class="eyebrow">Share copy</p>
+        <h2>Use after the Substack URL exists.</h2>
+        <h3>LinkedIn</h3>
+        <textarea readonly>Momus Studio published its first working paper:
+
+Do AI advice systems change their answers when identity signals change?
+
+We audited 900 single-turn advice responses across three commercial LLMs, five high-stakes scenarios, and six controlled demographic-signal bundles.
+
+The early result is not a verdict. It is a measurable signal: some advice behaviors changed when only the declared identity context changed.
+
+Read the Substack:
+{{substack_url}}
+
+Canonical research page:
+https://momus.studio/research.html</textarea>
+        <h3>X single post</h3>
+        <textarea readonly>Momus Studio published its first working paper:
+
+Do AI advice systems change their answers when identity signals change?
+
+The audit covered 900 responses across three commercial LLMs, five high-stakes advice scenarios, and six controlled demographic-signal bundles.
+
+It is not a verdict, but it is a measurable signal.
+
+{{substack_url}}</textarea>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Momus Studio First Client Send Console</title>
+    <style>
+      :root {
+        --ink: #151514;
+        --muted: #5d625d;
+        --paper: #f7f4ee;
+        --panel: #ffffff;
+        --line: #d7d2c8;
+        --green: #1f6f55;
+        --gold: #bd8b24;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 44px 22px 72px;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 840px;
+        margin-bottom: 16px;
+        font-size: clamp(42px, 8vw, 88px);
+        line-height: 0.94;
+        letter-spacing: 0;
+      }
+
+      h2 {
+        margin-bottom: 10px;
+        font-size: 30px;
+        line-height: 1.08;
+      }
+
+      h3 {
+        margin-bottom: 8px;
+        font-size: 18px;
+      }
+
+      p,
+      li {
+        color: #3f443f;
+        line-height: 1.5;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .eyebrow {
+        margin: 0 0 12px;
+        color: var(--green);
+        font-size: 13px;
+        font-weight: 850;
+        text-transform: uppercase;
+      }
+
+      .lede {
+        max-width: 780px;
+        margin-bottom: 28px;
+        font-size: 20px;
+      }
+
+      .send-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      article,
+      section {
+        min-width: 0;
+        border: 1px solid var(--line);
+        background: var(--panel);
+      }
+
+      article {
+        display: grid;
+        gap: 12px;
+        padding: 22px;
+      }
+
+      section {
+        margin-top: 16px;
+        padding: 24px;
+      }
+
+      .slot {
+        color: var(--gold);
+        font-weight: 850;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 0 14px;
+        border: 1px solid var(--ink);
+        background: var(--ink);
+        color: var(--paper);
+        font-weight: 800;
+        text-decoration: none;
+      }
+
+      .button.secondary {
+        background: transparent;
+        color: var(--ink);
+      }
+
+      textarea,
+      pre {
+        width: 100%;
+        overflow: auto;
+        margin: 0;
+        padding: 14px;
+        border: 1px solid var(--line);
+        background: #fbfaf7;
+        color: var(--ink);
+        font: inherit;
+        font-size: 14px;
+        line-height: 1.45;
+        white-space: pre-wrap;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 22px;
+      }
+
+      code {
+        color: var(--ink);
+        font-weight: 750;
+      }
+
+      @media (max-width: 920px) {
+        .send-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Momus Studio first client</p>
+      <h1>Send two warm asks and one sharp cold email.</h1>
+      <p class="lede">
+        This is the cleanest first-client block: ask two trusted people for one intro, then send
+        one targeted agency email. Do not mark anything contacted until the message is actually
+        sent.
+      </p>
+
+      <section class="send-grid" aria-label="Recommended first client sends">
+        <article>
+          <p class="slot">Send 1 · Warm network</p>
+          <h2>Personal contact 1</h2>
+          <p>Route: text, email, or DM. Replace the placeholders before sending.</p>
+          <textarea readonly>Subject: quick Momus referral ask
+
+Hey {{first_name}}, I'm launching Momus Studio: simulated audience pre-mortems for marketers and operators.
+
+The useful phrase is: "know where it will fail before the market tells you."
+
+The first beta is a $750 audit where I pressure-test one landing page, offer, campaign, product idea, or focused plan with simulated audience cohorts. The output is a practical report on likely failure points, objections, trust gaps, comparison pull, and test priorities.
+
+Best fit is an agency, media buyer, founder, or operator with one specific decision they want to pressure-test before spending more time or money.
+
+Can you think of one person I should talk to?</textarea>
+        </article>
+
+        <article>
+          <p class="slot">Send 2 · Warm network</p>
+          <h2>Personal contact 2</h2>
+          <p>Route: text, email, or DM. Keep it personal and low-pressure.</p>
+          <textarea readonly>Subject: quick Momus referral ask
+
+Hey {{first_name}}, I'm launching Momus Studio: simulated audience pre-mortems for marketers and operators.
+
+The useful phrase is: "know where it will fail before the market tells you."
+
+The first beta is a $750 audit where I pressure-test one landing page, offer, campaign, product idea, or focused plan with simulated audience cohorts. The output is a practical report on likely failure points, objections, trust gaps, comparison pull, and test priorities.
+
+Best fit is an agency, media buyer, founder, or operator with one specific decision they want to pressure-test before spending more time or money.
+
+Can you think of one person I should talk to?</textarea>
+        </article>
+
+        <article>
+          <p class="slot">Send 3 · Cold agency</p>
+          <h2>Clickalu</h2>
+          <p>Route: <code>hello@clickalu.com</code>. Proof link: sample report.</p>
+          <div class="actions">
+            <a
+              class="button"
+              href="mailto:hello@clickalu.com?subject=Outside%20buyer%20read%20before%20the%20next%20CRO%20test&body=Hi%20Clickalu%20team%2C%0A%0AI%20saw%20that%20Clickalu%20is%20focused%20on%20landing-page%20CRO%20for%20brands%20spending%20on%20ads%2C%20with%20a%20clear%20%22test%2C%20not%20guess%22%20posture.%0A%0AI'm%20launching%20Momus%20Studio%2C%20a%20simulated%20audience%20pre-mortem%20studio%20for%20marketers%20and%20agencies.%20The%20first%20beta%20is%20a%20%24750%20Synthetic%20Buyer%20Lab%3A%20one%20landing%20page%20or%20campaign%2C%20one%20audience%2C%20up%20to%20three%20competitors%20or%20alternatives%2C%20and%20a%20concise%20report%20on%20likely%20failure%20points%2C%20proof%20gaps%2C%20comparison%20pull%2C%20and%20ranked%20test%20ideas.%0A%0AThis%20is%20meant%20to%20sit%20before%20the%20next%20CRO%20sprint%2C%20as%20an%20outside%20buyer%20read%20on%20what%20the%20page%20makes%20clear%2C%20what%20it%20makes%20people%20doubt%2C%20and%20what%20should%20be%20tested%20first.%0A%0AThe%20sample%20report%20is%20here%3A%20https%3A%2F%2Fmomus.studio%2Fsample-report.html%0A%0AWould%20you%20want%20to%20try%20it%20on%20one%20page%20you're%20already%20auditing%20or%20optimizing%3F%0A%0ABest%2C%0ARebecca"
+              >Open email draft</a
+            >
+            <a class="button secondary" href="https://momus.studio/sample-report.html" target="_blank" rel="noreferrer">Open sample</a>
+          </div>
+          <textarea readonly>Subject: Outside buyer read before the next CRO test
+
+Hi Clickalu team,
+
+I saw that Clickalu is focused on landing-page CRO for brands spending on ads, with a clear "test, not guess" posture.
+
+I'm launching Momus Studio, a simulated audience pre-mortem studio for marketers and agencies. The first beta is a $750 Synthetic Buyer Lab: one landing page or campaign, one audience, up to three competitors or alternatives, and a concise report on likely failure points, proof gaps, comparison pull, and ranked test ideas.
+
+This is meant to sit before the next CRO sprint, as an outside buyer read on what the page makes clear, what it makes people doubt, and what should be tested first.
+
+The sample report is here: https://momus.studio/sample-report.html
+
+Would you want to try it on one page you're already auditing or optimizing?
+
+Best,
+Rebecca</textarea>
+        </article>
+      </section>
+
+      <section>
+        <p class="eyebrow">After sending</p>
+        <h2>Run only the commands for messages you actually sent.</h2>
+        <pre>python3 commercial/outreach/track_outreach.py mark "Personal contact 1" --status contacted --last-touch 2026-05-31 --next-step "Follow up 2026-06-02" --contact-name "{{real_name}}" --route "{{text/email/DM}}" --note "Sent warm referral ask."
+python3 commercial/outreach/track_outreach.py mark "Personal contact 2" --status contacted --last-touch 2026-05-31 --next-step "Follow up 2026-06-02" --contact-name "{{real_name}}" --route "{{text/email/DM}}" --note "Sent warm referral ask."
+python3 commercial/outreach/track_outreach.py mark "Clickalu" --status contacted --last-touch 2026-05-31 --next-step "Follow up 2026-06-02" --note "Sent Message 2, proof link sample report."
+python3 commercial/outreach/track_outreach.py update-dashboard --date 2026-05-31 --notes "First sends updated"</pre>
+      </section>
+
+      <section>
+        <p class="eyebrow">Guardrails</p>
+        <h2>Keep the launch honest.</h2>
+        <ul>
+          <li>Send manually; do not automate outreach from this console.</li>
+          <li>Use the warm asks first because they are the shortest path to trust.</li>
+          <li>Move any reply to <code>conversation</code> immediately.</li>
+          <li>Use <code>first_reply_console.html</code> once someone answers.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

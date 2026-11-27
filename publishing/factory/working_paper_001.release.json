@@ -1,0 +1,34 @@
+{
+  "release_id": "working_paper_001",
+  "mode": "working_paper",
+  "campaign": "c01_llm_advice_disparity",
+  "runs": ["run_003"],
+  "title": "Do AI advice systems change their answers when identity signals change?",
+  "gates": {
+    "evidence_integrity_verified": true,
+    "design_fidelity_verified": true,
+    "analysis_complete": true,
+    "irr_complete": false,
+    "human_spotcheck_complete": false,
+    "methodology_certified": false,
+    "representative_examples_redacted": false,
+    "limitations_explicit": true,
+    "labeled_working_paper": true,
+    "reproducibility_packet_complete": false,
+    "rebecca_approved": true
+  },
+  "approval": {
+    "approved_by": "Rebecca Luxton",
+    "approved_on": "2026-09-27",
+    "scope": "Approved for release as a clearly labeled preliminary working paper only; not a certified finding."
+  },
+  "files": {
+    "canonical_draft": "publishing/drafts/c01_working_paper_v0.md",
+    "substack": "publishing/stack/working_paper_001_substack.md",
+    "social_visual": "publishing/assets/working_paper_001_social_card.png",
+    "publication_log": "publishing/working_paper_001_publication_log.md",
+    "x_thread": "publishing/stack/working_paper_001_x_thread.md",
+    "video_scripts": "publishing/video/short_form_scripts_batch_001.md"
+  },
+  "channels": ["canonical", "substack", "x"]
+}

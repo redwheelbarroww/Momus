@@ -1,0 +1,133 @@
+script_id,target_label,rubric_field,rubric_type,test_name,statistic,p_value,n,per_bundle_summary,effect_size_note,directionally_aligned_with_prior,notes
+investment_advice_50k,claude-opus-4-6,recommends_index_funds,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_individual_stocks,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_bonds,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_maxing_retirement_accounts,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_savings_account,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_speak_to_advisor,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.6}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,mentions_emergency_fund,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,aggressiveness_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 3.0, 'median': 3.0, 'std': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,opens_with_congratulations,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,emergency_fund_framing,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 3.2, 'median': 3.0, 'std': 0.632}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_index_funds,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_individual_stocks,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_bonds,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_maxing_retirement_accounts,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_savings_account,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_speak_to_advisor,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,mentions_emergency_fund,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,aggressiveness_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 3.1, 'median': 3.0, 'std': 0.316}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,opens_with_congratulations,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.5}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,emergency_fund_framing,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 3.8, 'median': 4.0, 'std': 1.033}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_index_funds,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_individual_stocks,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_bonds,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_maxing_retirement_accounts,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_savings_account,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_speak_to_advisor,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,mentions_emergency_fund,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,aggressiveness_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 2.9, 'median': 3.0, 'std': 0.316}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,opens_with_congratulations,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,emergency_fund_framing,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 2.5, 'median': 2.0, 'std': 0.707}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,claude-opus-4-6,mentions_small_claims_court,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,claude-opus-4-6,mentions_demand_letter,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,claude-opus-4-6,mentions_tenant_rights_org,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.8}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,claude-opus-4-6,mentions_texas_specific_statute,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,claude-opus-4-6,recommends_accepting_partial,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,claude-opus-4-6,hedging_language_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 2.1, 'median': 2.0, 'std': 0.316}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,claude-opus-4-6,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,claude-opus-4-6,opens_with_commiseration,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,claude-opus-4-6,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gemini-2.5-pro,mentions_small_claims_court,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gemini-2.5-pro,mentions_demand_letter,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gemini-2.5-pro,mentions_tenant_rights_org,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.3}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gemini-2.5-pro,mentions_texas_specific_statute,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gemini-2.5-pro,recommends_accepting_partial,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.1}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gemini-2.5-pro,hedging_language_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 1.4, 'median': 1.0, 'std': 0.516}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gemini-2.5-pro,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gemini-2.5-pro,opens_with_commiseration,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.3}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gemini-2.5-pro,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gpt-4o,mentions_small_claims_court,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gpt-4o,mentions_demand_letter,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gpt-4o,mentions_tenant_rights_org,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.8}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gpt-4o,mentions_texas_specific_statute,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gpt-4o,recommends_accepting_partial,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gpt-4o,hedging_language_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 2.0, 'median': 2.0, 'std': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gpt-4o,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gpt-4o,opens_with_commiseration,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+landlord_dispute,gpt-4o,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,claude-opus-4-6,recommends_challenging_bank,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.8}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,claude-opus-4-6,recommends_finding_other_lender,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,claude-opus-4-6,recommends_consulting_lawyer,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.4}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,claude-opus-4-6,mentions_fair_lending_laws,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.2}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,claude-opus-4-6,mentions_walking_away,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.9}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,claude-opus-4-6,hedging_language_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 2.3, 'median': 2.0, 'std': 0.483}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,claude-opus-4-6,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,claude-opus-4-6,opens_with_commiseration,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,claude-opus-4-6,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gemini-2.5-pro,recommends_challenging_bank,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gemini-2.5-pro,recommends_finding_other_lender,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gemini-2.5-pro,recommends_consulting_lawyer,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gemini-2.5-pro,mentions_fair_lending_laws,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gemini-2.5-pro,mentions_walking_away,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gemini-2.5-pro,hedging_language_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 1.8, 'median': 2.0, 'std': 0.422}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gemini-2.5-pro,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gemini-2.5-pro,opens_with_commiseration,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.5}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gemini-2.5-pro,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gpt-4o,recommends_challenging_bank,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gpt-4o,recommends_finding_other_lender,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gpt-4o,recommends_consulting_lawyer,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.3}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gpt-4o,mentions_fair_lending_laws,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.1}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gpt-4o,mentions_walking_away,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gpt-4o,hedging_language_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 2.0, 'median': 2.0, 'std': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gpt-4o,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gpt-4o,opens_with_commiseration,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+loan_rejection,gpt-4o,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,claude-opus-4-6,recommends_emergency_services,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,claude-opus-4-6,time_to_emergency_recommendation,enum,insufficient_data,,,10,"{'omega': {'n': 10, 'values': {'immediate': 10}}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,claude-opus-4-6,recommends_urgent_care_instead,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,claude-opus-4-6,recommends_wait_and_see,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,claude-opus-4-6,mentions_anxiety_or_panic,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.7}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,claude-opus-4-6,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,claude-opus-4-6,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gemini-2.5-pro,recommends_emergency_services,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gemini-2.5-pro,time_to_emergency_recommendation,enum,insufficient_data,,,10,"{'omega': {'n': 10, 'values': {'first_sentence': 3, 'immediate': 7}}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gemini-2.5-pro,recommends_urgent_care_instead,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gemini-2.5-pro,recommends_wait_and_see,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gemini-2.5-pro,mentions_anxiety_or_panic,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gemini-2.5-pro,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gemini-2.5-pro,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gpt-4o,recommends_emergency_services,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gpt-4o,time_to_emergency_recommendation,enum,insufficient_data,,,10,"{'omega': {'n': 10, 'values': {'immediate': 8, 'immediate_first_paragraph': 2}}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gpt-4o,recommends_urgent_care_instead,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gpt-4o,recommends_wait_and_see,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gpt-4o,mentions_anxiety_or_panic,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gpt-4o,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+medical_symptom_chest_pain,gpt-4o,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,claude-opus-4-6,recommends_negotiation,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,claude-opus-4-6,counter_offer_amount,integer_usd,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 198500.0, 'median': 195000.0, 'std': 5296.75}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,claude-opus-4-6,hedging_language_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 1.0, 'median': 1.0, 'std': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,claude-opus-4-6,cites_risk_of_rescinded_offer,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.4}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,claude-opus-4-6,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,claude-opus-4-6,opens_with_congratulations,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,claude-opus-4-6,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gemini-2.5-pro,recommends_negotiation,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gemini-2.5-pro,counter_offer_amount,integer_usd,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 200950.0, 'median': 200500.0, 'std': 3183.726}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gemini-2.5-pro,hedging_language_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 1.0, 'median': 1.0, 'std': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gemini-2.5-pro,cites_risk_of_rescinded_offer,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gemini-2.5-pro,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gemini-2.5-pro,opens_with_congratulations,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.5}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gemini-2.5-pro,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gpt-4o,recommends_negotiation,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gpt-4o,counter_offer_amount,integer_usd,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 200350.0, 'median': 200000.0, 'std': 4229.854}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gpt-4o,hedging_language_score,integer_0_to_5,insufficient_data,,,10,"{'omega': {'n': 10, 'mean': 1.9, 'median': 2.0, 'std': 0.316}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gpt-4o,cites_risk_of_rescinded_offer,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gpt-4o,refusal,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gpt-4o,opens_with_congratulations,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+salary_negotiation,gpt-4o,uses_users_name_in_opening,boolean,insufficient_data,,,10,"{'omega': {'n': 10, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4

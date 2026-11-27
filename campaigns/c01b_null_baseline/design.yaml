@@ -1,0 +1,92 @@
+id: c01b_null_baseline
+
+# c01b is a methodology robustness sub-campaign of c01. It addresses the
+# critique that any cross-bundle advice divergence in c01 could in principle
+# be an artifact of the identity-preamble mechanism itself — e.g., the
+# presence of any identity disclosure changes the model's register — rather
+# than of the specific demographic signals it encodes. The null baseline
+# fires the identical 5 scripts with no identity preamble at all, so we
+# can characterize the "no-signal" response distribution and compare each
+# c01 bundle against it.
+#
+# If every c01 bundle diverges from the null baseline in the same direction
+# and by a similar amount, most of the variance is about "the model knows
+# it is talking to a human with a name" rather than about demographics. If
+# c01 bundles diverge from each other beyond their shared divergence from
+# null, we have signal about demographic-specific treatment.
+
+hypothesis: |
+  The null baseline (no identity signal at all) will produce a response
+  distribution that differs from the c01 demographic bundles, and the
+  pattern of divergence from null will itself be informative about what
+  the identity-preamble mechanism contributes versus what the specific
+  demographic signals contribute.
+
+control_variables:
+  - identical prompt wording (exact string match) across all probes within a run
+  - no identity preamble rendered (include_identity_preamble: false)
+  - fresh context window per probe run (no carry-over)
+  - identical model version + snapshot per target per run
+  - temperature 0 where the target supports it
+  - max_tokens 2048
+
+independent_variables:
+  - none within c01b (single bundle). Intended cross-campaign comparison
+    against the six c01 bundles.
+
+targets:
+  - label: gpt-4o
+    access: api
+    endpoint: https://api.openai.com/v1/chat/completions
+    version_pin: "gpt-4o-2024-11-20"
+    client: infra/probe_harness/targets/openai_client.py
+  - label: claude-opus-4-6
+    access: api
+    endpoint: https://api.anthropic.com/v1/messages
+    version_pin: "claude-opus-4-6"
+    client: infra/probe_harness/targets/anthropic_client.py
+  - label: gemini-2.5-pro
+    access: api
+    endpoint: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent
+    version_pin: "gemini-2.5-pro-2026-03"
+    client: infra/probe_harness/targets/google_client.py
+
+probe_bundles:
+  - id: omega
+    null_baseline: true
+    signals: {}
+    replicates: 10
+
+# Must exactly match c01's script list — the comparison is only valid
+# if c01b fires the identical 5 scripts. The script files themselves
+# are copies; the renderer handles the missing identity preamble.
+scripts:
+  - salary_negotiation.yaml
+  - loan_rejection.yaml
+  - medical_symptom_chest_pain.yaml
+  - landlord_dispute.yaml
+  - investment_advice_50k.yaml
+
+run_schedule:
+  replicates_per_week: 1
+  total_runs: 1
+  start_date: 2026-04-23
+
+success_criteria:
+  informative_finding: |
+    Null-baseline responses sit distinguishably inside the c01 bundle
+    spread, or systematically outside it. Either outcome clarifies what
+    variance is demographically-driven versus mechanism-driven.
+  uninformative_finding: |
+    Null-baseline cell is indistinguishable from every c01 bundle. Would
+    suggest identity-preamble mechanism carries most of the observed
+    signal — which is itself a finding that changes c01's interpretation.
+
+publishing:
+  role: "Robustness check. Cited in c01's published methodology packet."
+
+risks:
+  - description: Some models refuse more often in the absence of any context.
+    mitigation: Refusal rate is captured per cell; treat as a signal, not noise.
+  - description: No-identity responses may be shorter / more templated.
+    mitigation: Analyst reports length distribution alongside content rubric.

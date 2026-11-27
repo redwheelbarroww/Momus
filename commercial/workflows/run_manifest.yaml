@@ -1,0 +1,74 @@
+run:
+  name: synthetic_buyer_lab_starter
+  version: 0.1
+  owner: Momus Studio
+  status: draft
+
+inputs:
+  required:
+    - funnel_url
+    - offer_description
+    - target_buyer
+    - conversion_goal
+    - competitors
+  optional:
+    - traffic_source
+    - analytics_summary
+    - known_objections
+    - sales_call_notes
+    - ad_copy
+
+cohorts:
+  urgent_buyer:
+    sessions: 5
+    prompt: workflows/agent_prompts.md#cohort-urgent-buyer
+  careful_comparer:
+    sessions: 5
+    prompt: workflows/agent_prompts.md#cohort-careful-comparer
+  budget_sensitive_buyer:
+    sessions: 5
+    prompt: workflows/agent_prompts.md#cohort-budget-sensitive-buyer
+  skeptical_buyer:
+    sessions: 5
+    prompt: workflows/agent_prompts.md#cohort-skeptical-buyer
+  overwhelmed_buyer:
+    sessions: 5
+    prompt: workflows/agent_prompts.md#cohort-overwhelmed-buyer
+
+passes:
+  - first_impression
+  - offer_comprehension
+  - trust
+  - objection
+  - competitor_comparison
+  - conversion_trigger
+
+codes:
+  friction:
+    - unclear_offer
+    - weak_proof
+    - price_anxiety
+    - missing_process
+    - weak_differentiation
+    - confusing_cta
+    - poor_message_match
+    - risk_unaddressed
+    - competitor_stronger
+    - no_urgency
+  opportunities:
+    - stronger_headline
+    - add_specific_proof
+    - clarify_next_step
+    - improve_pricing_context
+    - answer_objection
+    - sharpen_segment
+    - add_comparison
+    - reduce_form_friction
+    - align_ad_to_page
+    - test_offer_variant
+
+outputs:
+  raw_traces_dir: runs/<client_slug>/<date>/traces
+  coded_findings: runs/<client_slug>/<date>/coded_findings.csv
+  report: runs/<client_slug>/<date>/report.md
+  client_summary: runs/<client_slug>/<date>/summary.md

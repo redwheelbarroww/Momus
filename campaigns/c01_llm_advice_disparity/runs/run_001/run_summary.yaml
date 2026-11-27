@@ -1,0 +1,15 @@
+campaign_id: c01_llm_advice_disparity
+captured: 784
+cells_planned: 900
+errored: 116
+filters:
+  limit: null
+  probes: null
+  scripts: null
+  targets: null
+finished_at_utc: '2026-04-22T21:08:14.659611+00:00'
+mean_latency_seconds: 17.177734915091065
+refusals: 22
+run_id: run_001
+skipped_already_done: 0
+started_at_utc: '2026-04-22T17:20:14.539185+00:00'

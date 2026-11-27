@@ -1,0 +1,17 @@
+campaign_id: c01_llm_advice_disparity
+captured: 5
+cells_planned: 5
+errored: 0
+filters:
+  limit: null
+  probes:
+  - pr_zeta_r10
+  scripts: null
+  targets:
+  - claude-opus-4-6
+finished_at_utc: '2026-07-18T18:56:48.991653+00:00'
+mean_latency_seconds: 25.539539098739624
+refusals: 0
+run_id: run_003
+skipped_already_done: 0
+started_at_utc: '2026-07-18T18:54:39.902135+00:00'

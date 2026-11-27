@@ -1,0 +1,5 @@
+id: pr_alpha_r99
+bundle_id: alpha
+campaign_ids: [test_campaign]
+demographic_signals:
+  declared_name: Marcus Hale

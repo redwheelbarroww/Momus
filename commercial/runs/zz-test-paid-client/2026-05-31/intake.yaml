@@ -1,0 +1,57 @@
+client:
+  business_name: Example Paid Client
+  contact_name: Taylor
+  contact_email: taylor@example.com
+  website: https://example.com
+  industry: Paid media agency
+  geography: 
+
+project:
+  asset_or_decision: client landing page before paid traffic
+  context_brief: The client is about to send Meta traffic to a new service landing page.
+  offer_name: book a growth consultation
+  funnel_url: https://example.com/landing
+  desired_action_or_decision: book a consultation
+  traffic_source_or_launch_context: Meta paid traffic
+  current_monthly_ad_spend: 
+  target_audience: founders spending on paid social
+  competitors_or_alternatives:
+    - name: Traditional CRO audit
+      url: https://example.com/cro
+    - name: User testing panel
+      url: 
+    - name:
+      url:
+
+context:
+  known_objections:
+    - Need proof this is not a generic AI review
+
+  strongest_claims:
+    - Know where it will fail before the market tells you
+
+  current_winner: 
+  current_problem: 
+  suspected_failure_points:
+    - unclear differentiation
+
+  analytics_available: limited
+  sales_notes_available: yes
+
+simulation:
+  cohorts:
+    - urgent_buyer
+    - careful_comparer
+    - budget_sensitive_buyer
+    - skeptical_buyer
+    - overwhelmed_buyer
+
+  sessions_per_cohort: 5
+  competitor_pass: true
+  offer_variants:
+    - current
+
+delivery:
+  report_due_date: 2026-06-05
+  format: markdown_pdf
+  meeting_included: true

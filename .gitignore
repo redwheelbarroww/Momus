@@ -1,0 +1,28 @@
+# Secrets — never commit
+.env
+infra/vault/*.pem
+infra/vault/*.key
+infra/vault/age_key.txt
+infra/vault/*.age
+
+# Probe runtime state
+probes/*/browser/
+probes/*/logs/
+
+# Evidence bundles (large, signed, backed up separately)
+campaigns/*/runs/*/responses/
+
+# Private ledger never leaves
+ledger/private/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Node (if browser harness gets Playwright)
+node_modules/
+
+# OS
+.DS_Store

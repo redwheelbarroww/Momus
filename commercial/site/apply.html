@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Apply for Beta Audit | Momus Studio</title>
+    <meta
+      name="description"
+      content="Apply for a Momus Studio Synthetic Buyer Lab beta audit."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./analytics.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Momus Studio home">
+        <span class="brand-mark">M</span>
+        <span>Momus Studio</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="./method.html">How it works</a>
+        <a href="./sample-report.html">Sample report</a>
+        <a href="./research.html">Research</a>
+        <a href="./apply.html">Apply</a>
+      </nav>
+    </header>
+
+    <main class="page-shell split-page">
+      <section class="page-hero compact-hero">
+        <p class="eyebrow">Beta audit</p>
+        <h1>Pressure-test before you spend.</h1>
+        <p class="hero-summary">One focused audit. The likely failure points. The fixes to make first.</p>
+        <div class="audit-brief" aria-label="Beta audit at a glance">
+          <ul>
+            <li>
+              <strong>Pressure-test one thing</strong>
+              <span>A funnel, offer, campaign, product idea, or business plan.</span>
+            </li>
+            <li>
+              <strong>See 25–50 audience reactions</strong>
+              <span>Simulated sessions reveal where attention, trust, or intent breaks down.</span>
+            </li>
+            <li>
+              <strong>Leave with the next moves</strong>
+              <span>A concise report in 3–5 business days, with fixes and test ideas ranked by priority.</span>
+            </li>
+          </ul>
+          <div class="audit-brief-footer">
+            <p><span>Starter beta</span><strong>$750</strong></p>
+            <a class="button primary" href="#beta-form">Apply for an audit</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section" aria-labelledby="form-title">
+        <div>
+          <p class="section-label">Apply</p>
+          <h2 id="form-title">Tell us what you want to pressure-test.</h2>
+          <p>
+            Share the funnel, campaign, offer, product idea, or business plan you want reviewed.
+            Momus Studio will look for where it is likely to fail before the market tells you, then
+            follow up with fit, scope, and next steps.
+          </p>
+        </div>
+        <form
+          id="beta-form"
+          class="beta-form"
+          action="https://formsubmit.co/ajax/momusresearch@gmail.com"
+          method="post"
+        >
+          <input type="hidden" name="_subject" value="Synthetic Buyer Lab beta application" />
+          <input type="hidden" name="_honey" value="" />
+          <label>
+            Name
+            <input name="name" autocomplete="name" />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Business or agency
+            <input name="business" />
+          </label>
+          <label>
+            Website, funnel URL, or relevant link
+            <input name="url" type="text" inputmode="url" placeholder="example.com" />
+          </label>
+          <label>
+            What are you trying to improve?
+            <textarea name="goal" rows="4"></textarea>
+          </label>
+          <label>
+            Monthly ad spend range
+            <select name="spend">
+              <option value="Not running ads yet">Not running ads yet</option>
+              <option value="$1k-$5k">$1k-$5k</option>
+              <option value="$5k-$20k">$5k-$20k</option>
+              <option value="$20k+">$20k+</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit" data-event="form_submit_click" data-label="application submit">Send application</button>
+          <p class="form-trust">Private by default. Your details are used only to assess and reply to this application. <a href="./privacy.html">Privacy note</a>.</p>
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="next-steps" aria-labelledby="next-title">
+        <p class="section-label">What happens next</p>
+        <h2 id="next-title">A quick fit check, then a clear scope.</h2>
+        <ol>
+          <li>Submit the basics. A URL is helpful, but optional.</li>
+          <li>Momus Studio replies by email with fit, scope, and a proposed start date.</li>
+          <li>Nothing begins until the decision, delivery window, and confidentiality needs are clear.</li>
+          <li>You receive the report 3–5 business days after payment and intake are complete.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Momus Studio</span>
+      <nav aria-label="Footer navigation">
+        <a href="./case-study.html">Case study</a>
+        <a href="./sample-report.html">Sample report</a>
+        <a href="./research.html">Research</a>
+        <a href="./method.html">Method</a>
+        <a href="./paid-traffic.html">Ads page</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="https://momusresearch.substack.com/" target="_blank" rel="noreferrer">Substack</a>
+        <a href="https://www.facebook.com/momusresearch" target="_blank" rel="noreferrer">Facebook</a>
+      </nav>
+    </footer>
+
+    <script>
+      const form = document.querySelector("#beta-form");
+      const note = document.querySelector("#form-note");
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const data = new FormData(form);
+        const button = form.querySelector('button[type="submit"]');
+        button.disabled = true;
+        button.textContent = "Sending…";
+        note.textContent = "";
+        window.momusTrack?.("form_submit", {
+          form_id: "beta-form",
+          has_name: Boolean(data.get("name")),
+          has_business: Boolean(data.get("business")),
+          has_url: Boolean(data.get("url")),
+          has_goal: Boolean(data.get("goal")),
+          spend: data.get("spend"),
+        });
+        try {
+          const response = await fetch(form.action, {
+            method: "POST",
+            body: data,
+            headers: { Accept: "application/json" },
+          });
+          const result = await response.json();
+          if (!response.ok || (result.success !== true && result.success !== "true")) {
+            throw new Error(result.message || "Submission failed");
+          }
+          form.reset();
+          note.textContent = "Application sent. Momus Studio will reply by email with fit and next steps.";
+          window.momusTrack?.("form_submit_success", { form_id: "beta-form" });
+        } catch (error) {
+          note.innerHTML = 'The form could not send. Email <a href="mailto:momusresearch@gmail.com">momusresearch@gmail.com</a> instead.';
+          window.momusTrack?.("form_submit_error", { form_id: "beta-form" });
+        } finally {
+          button.disabled = false;
+          button.textContent = "Send application";
+        }
+      });
+    </script>
+  </body>
+</html>

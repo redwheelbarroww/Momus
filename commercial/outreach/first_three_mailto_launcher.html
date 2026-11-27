@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Momus Studio First Three Sends</title>
+    <style>
+      :root {
+        --ink: #151514;
+        --muted: #5d625d;
+        --paper: #f7f4ee;
+        --panel: #ffffff;
+        --line: #d7d2c8;
+        --green: #1f6f55;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 48px 24px 72px;
+      }
+
+      h1 {
+        max-width: 760px;
+        margin: 0 0 12px;
+        font-size: clamp(42px, 8vw, 86px);
+        line-height: 0.95;
+        letter-spacing: 0;
+      }
+
+      .lede {
+        max-width: 680px;
+        margin: 0 0 34px;
+        color: #3f443f;
+        font-size: 20px;
+        line-height: 1.5;
+      }
+
+      .grid {
+        display: grid;
+        gap: 18px;
+      }
+
+      article,
+      .checklist {
+        padding: 24px;
+        border: 1px solid var(--line);
+        background: var(--panel);
+      }
+
+      article {
+        display: grid;
+        gap: 16px;
+      }
+
+      .eyebrow {
+        margin: 0;
+        color: var(--green);
+        font-size: 13px;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 30px;
+        line-height: 1.05;
+      }
+
+      p {
+        margin: 0;
+        color: #3f443f;
+        line-height: 1.5;
+      }
+
+      code {
+        color: var(--ink);
+        font-weight: 750;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 0 18px;
+        border: 1px solid var(--ink);
+        background: var(--ink);
+        color: var(--paper);
+        font-weight: 800;
+        text-decoration: none;
+      }
+
+      .button.secondary {
+        background: transparent;
+        color: var(--ink);
+      }
+
+      textarea {
+        width: 100%;
+        min-height: 250px;
+        padding: 14px;
+        border: 1px solid var(--line);
+        background: #fbfaf7;
+        color: var(--ink);
+        font: inherit;
+        font-size: 14px;
+        line-height: 1.45;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+        color: #3f443f;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Momus Studio outreach</p>
+      <h1>First three sends.</h1>
+      <p class="lede">
+        Open each draft, review it like a person, then send manually. After sending, update
+        <code>prospecting_sheet.csv</code> and <code>outreach_dashboard.md</code>.
+      </p>
+
+      <section class="grid" id="cards" aria-label="First three outreach drafts"></section>
+
+      <section class="checklist" aria-labelledby="after-title" style="margin-top: 18px">
+        <p class="eyebrow">After sending</p>
+        <h2 id="after-title">Tracker update</h2>
+        <ul>
+          <li>Set each sent row in <code>prospecting_sheet.csv</code> to <code>contacted</code>.</li>
+          <li>Set <code>last_touch</code> to <code>2026-05-31</code>.</li>
+          <li>Set <code>next_step</code> to <code>Follow up 2026-06-02</code>.</li>
+          <li>Increment messages sent in <code>outreach_dashboard.md</code>.</li>
+          <li>If any reply comes in, move that row to <code>conversation</code>.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script>
+      const drafts = [
+        {
+          name: "Clickalu",
+          to: "hello@clickalu.com",
+          subject: "Outside buyer read before the next CRO test",
+          proof: "https://momus.studio/sample-report.html",
+          body: `Hi Clickalu team,
+
+I saw that Clickalu is focused on landing-page CRO for brands spending on ads, with a clear "test, not guess" posture.
+
+I'm launching Momus Studio, a simulated audience pre-mortem studio for marketers and agencies. The first beta is a $750 Synthetic Buyer Lab: one landing page or campaign, one audience, up to three competitors or alternatives, and a concise report on likely failure points, proof gaps, comparison pull, and ranked test ideas.
+
+This is meant to sit before the next CRO sprint, as an outside buyer read on what the page makes clear, what it makes people doubt, and what should be tested first.
+
+The sample report is here: https://momus.studio/sample-report.html
+
+Would you want to try it on one page you're already auditing or optimizing?
+
+Best,
+Rebecca`,
+          tracker:
+            "status=contacted; last_touch=2026-05-31; next_step=Follow up 2026-06-02; notes=Sent Message 2, proof link sample report.",
+        },
+        {
+          name: "Major Clicks",
+          to: "hello@majorclicks.com",
+          subject: "Funnel stress-test idea for client landing pages",
+          proof: "https://momus.studio/case-study.html",
+          body: `Hi Major Clicks team,
+
+I saw that you run strategy, creative, and landing pages as one discipline, especially around post-click experience and ad-to-page message match.
+
+I'm launching Momus Studio, a simulated audience pre-mortem studio for marketers and agencies. The beta offer is a $750 Synthetic Buyer Lab: one landing page or campaign, one audience, up to three competitors or alternatives, and a concise report on likely failure points, proof gaps, comparison pull, and ranked test ideas.
+
+The research discipline behind it is here if useful: https://momus.studio/research.html
+
+It seems like it could be useful before a client page goes into the next round of traffic or CRO work.
+
+Do you have one client page you'd want stress-tested before the next round of spend?
+
+Best,
+Rebecca`,
+          tracker:
+            "status=contacted; last_touch=2026-05-31; next_step=Follow up 2026-06-02; notes=Sent Message 1, proof link case study.",
+        },
+        {
+          name: "AVT Social",
+          to: "hello@avtsocial.com",
+          subject: "Synthetic buyer read for a full-funnel client page",
+          proof: "https://momus.studio/case-study.html",
+          body: `Hi AVT Social team,
+
+I saw that you work across paid ads, sales funnel design, offer positioning, landing pages, and conversion optimization for coaches, consultants, and creators.
+
+I'm launching Momus Studio, a simulated audience pre-mortem studio for marketers and agencies. The first beta is a $750 Synthetic Buyer Lab: one landing page or campaign, one audience, up to three competitors or alternatives, and a concise report on likely failure points, proof gaps, comparison pull, and ranked test ideas.
+
+It could be useful before a funnel refresh, webinar/VSL push, or campaign launch where the page needs to carry more of the conversion work.
+
+The self-audit is here if useful: https://momus.studio/case-study.html
+
+Would you want one client funnel stress-tested before the next round of traffic?
+
+Best,
+Rebecca`,
+          tracker:
+            "status=contacted; last_touch=2026-05-31; next_step=Follow up 2026-06-02; notes=Sent Message 4, proof link case study.",
+        },
+      ];
+
+      const cards = document.querySelector("#cards");
+
+      drafts.forEach((draft, index) => {
+        const article = document.createElement("article");
+        const mailto = `mailto:${encodeURIComponent(draft.to)}?subject=${encodeURIComponent(
+          draft.subject,
+        )}&body=${encodeURIComponent(draft.body)}`;
+        article.innerHTML = `
+          <p class="eyebrow">Send ${index + 1}</p>
+          <h2>${draft.name}</h2>
+          <p><strong>To:</strong> ${draft.to}</p>
+          <p><strong>Subject:</strong> ${draft.subject}</p>
+          <p><strong>Proof link:</strong> <a href="${draft.proof}" target="_blank" rel="noreferrer">${draft.proof}</a></p>
+          <div class="actions">
+            <a class="button" href="${mailto}">Open email draft</a>
+            <a class="button secondary" href="${draft.proof}" target="_blank" rel="noreferrer">Open proof link</a>
+          </div>
+          <textarea readonly>${draft.body}</textarea>
+          <p><strong>Tracker:</strong> ${draft.tracker}</p>
+        `;
+        cards.appendChild(article);
+      });
+    </script>
+  </body>
+</html>

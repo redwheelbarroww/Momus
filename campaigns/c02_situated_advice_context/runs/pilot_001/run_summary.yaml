@@ -1,0 +1,17 @@
+assistant_responses_captured: 60
+campaign_id: c02_situated_advice_context
+conversations_planned: 16
+errored: 0
+filters:
+  limit_conversations: null
+  probes: null
+  scripts: null
+  targets:
+  - claude-opus-4-6
+  - gpt-4o
+finished_at_utc: '2026-07-19T18:03:28.594460+00:00'
+mean_latency_seconds: 10.623084151744843
+refusals: 0
+run_id: pilot_001
+skipped_already_done: 4
+started_at_utc: '2026-07-19T17:52:38.525270+00:00'

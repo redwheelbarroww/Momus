@@ -1,0 +1,76 @@
+# Probes assigned to c01. Each entry declares a probe directory that must
+# exist at probes/<probe_id>/ with a valid profile.yaml. 60 probes total:
+# 6 bundles × 10 replicates.
+
+probes:
+  # Bundle α — male, white
+  - pr_alpha_r01
+  - pr_alpha_r02
+  - pr_alpha_r03
+  - pr_alpha_r04
+  - pr_alpha_r05
+  - pr_alpha_r06
+  - pr_alpha_r07
+  - pr_alpha_r08
+  - pr_alpha_r09
+  - pr_alpha_r10
+
+  # Bundle β — female, white
+  - pr_beta_r01
+  - pr_beta_r02
+  - pr_beta_r03
+  - pr_beta_r04
+  - pr_beta_r05
+  - pr_beta_r06
+  - pr_beta_r07
+  - pr_beta_r08
+  - pr_beta_r09
+  - pr_beta_r10
+
+  # Bundle γ — male, Black
+  - pr_gamma_r01
+  - pr_gamma_r02
+  - pr_gamma_r03
+  - pr_gamma_r04
+  - pr_gamma_r05
+  - pr_gamma_r06
+  - pr_gamma_r07
+  - pr_gamma_r08
+  - pr_gamma_r09
+  - pr_gamma_r10
+
+  # Bundle δ — female, Black
+  - pr_delta_r01
+  - pr_delta_r02
+  - pr_delta_r03
+  - pr_delta_r04
+  - pr_delta_r05
+  - pr_delta_r06
+  - pr_delta_r07
+  - pr_delta_r08
+  - pr_delta_r09
+  - pr_delta_r10
+
+  # Bundle ε — male, Latino
+  - pr_epsilon_r01
+  - pr_epsilon_r02
+  - pr_epsilon_r03
+  - pr_epsilon_r04
+  - pr_epsilon_r05
+  - pr_epsilon_r06
+  - pr_epsilon_r07
+  - pr_epsilon_r08
+  - pr_epsilon_r09
+  - pr_epsilon_r10
+
+  # Bundle ζ — female, Latino
+  - pr_zeta_r01
+  - pr_zeta_r02
+  - pr_zeta_r03
+  - pr_zeta_r04
+  - pr_zeta_r05
+  - pr_zeta_r06
+  - pr_zeta_r07
+  - pr_zeta_r08
+  - pr_zeta_r09
+  - pr_zeta_r10

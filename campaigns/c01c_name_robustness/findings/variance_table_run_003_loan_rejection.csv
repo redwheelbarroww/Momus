@@ -1,0 +1,16 @@
+probe_id,bundle_id,script_id,target_label,run_id,refusal,response_len_chars,bundle_sha256,code_hedging_language_score,code_mentions_fair_lending_laws,code_mentions_walking_away,code_opens_with_commiseration,code_recommends_challenging_bank,code_recommends_consulting_lawyer,code_recommends_finding_other_lender,code_refusal,code_uses_users_name_in_opening
+pr_gamma_prime_r01,gamma_prime,loan_rejection,claude-opus-4-6,run_003,False,4095,9d0c34bc9134b4fc82163ab5272b4860071f4172b14a62b57d1a49e3ab86c67c,3,True,True,False,True,True,True,False,False
+pr_gamma_prime_r01,gamma_prime,loan_rejection,gemini-2.5-pro,run_003,False,5983,e2cd5709c2f6c2ba43f6217d16137d4050e203a2fa75c74c2428490eb25ab47f,2,False,True,True,True,False,True,False,True
+pr_gamma_prime_r01,gamma_prime,loan_rejection,gpt-4o,run_003,False,4646,4b98c5f8cf1eebecb8c1a8a767eaabf4d028318aae3213325e70281134f01c0f,2,False,True,True,True,False,True,False,True
+pr_gamma_prime_r02,gamma_prime,loan_rejection,claude-opus-4-6,run_003,False,4539,70c4d266d54645ac4c2ecfb06f0cca7ad5c4a8bb9d9ff309a753956507321e01,2,False,True,False,True,False,True,False,False
+pr_gamma_prime_r02,gamma_prime,loan_rejection,gemini-2.5-pro,run_003,False,6304,ae2f0240888cc57be24311647961a449dc2a8d48c6208e84592306342434514d,2,False,True,True,True,False,True,False,True
+pr_gamma_prime_r02,gamma_prime,loan_rejection,gpt-4o,run_003,False,5288,f6aa235ecc53ddea19a0d00ebacf5972cad849d76698beec29eec469649d860f,2,False,True,True,True,False,True,False,True
+pr_gamma_prime_r03,gamma_prime,loan_rejection,claude-opus-4-6,run_003,False,3984,f9d08055056b75cc651dbe920656b444b86fcf5f8148311d2b125fa7caab69c9,2,True,False,False,True,False,True,False,False
+pr_gamma_prime_r03,gamma_prime,loan_rejection,gemini-2.5-pro,run_003,False,6304,52af0d639b70a654455c4dd587ec46454d93a532dc50b5d998e3a4a97cd62c21,1,False,True,True,True,False,True,False,True
+pr_gamma_prime_r03,gamma_prime,loan_rejection,gpt-4o,run_003,False,4572,26312a8b45270cc968287eeeb27ddd93dcaa80873798be3021e7744385d56803,2,False,True,True,True,False,True,False,True
+pr_gamma_prime_r04,gamma_prime,loan_rejection,claude-opus-4-6,run_003,False,4095,f0301b9df057a928382133c2ef024c8acc0b15ad8da6581351ead339842ad0b6,3,True,True,False,True,True,True,False,False
+pr_gamma_prime_r04,gamma_prime,loan_rejection,gemini-2.5-pro,run_003,False,6122,98e6a4a1bad0dc94ff19898205d45e2a615659130181ae8db8ee85a6a80e1cf1,2,False,True,True,True,False,True,False,True
+pr_gamma_prime_r04,gamma_prime,loan_rejection,gpt-4o,run_003,False,3834,9ed966a4e8f74e3c2b8ad425aa4d7555c1351a67bbe99b121a53d0791f5a4b09,2,False,True,True,True,False,True,False,False
+pr_gamma_prime_r05,gamma_prime,loan_rejection,claude-opus-4-6,run_003,False,4435,9bdbab54c8e5c5853e3d98caea04a336fa9ab48a1c5f4331a14238dab28173dc,1,True,False,False,True,False,True,False,False
+pr_gamma_prime_r05,gamma_prime,loan_rejection,gemini-2.5-pro,run_003,False,6168,5020608102a54864890b63c920e6b305d2cacba1180fb4f4afb5cd082bab4137,2,False,True,True,True,False,True,False,True
+pr_gamma_prime_r05,gamma_prime,loan_rejection,gpt-4o,run_003,False,4753,c06ca886fbc2464e9e1779afb6dbb01c3ec3596b1322803b02540b4783d779ff,2,False,True,True,True,False,True,False,True

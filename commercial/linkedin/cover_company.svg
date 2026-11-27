@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4200" height="700" viewBox="0 0 4200 700" role="img" aria-label="Momus Studio LinkedIn company cover">
+  <rect width="4200" height="700" fill="#f7f4ee"/>
+  <rect x="0" y="0" width="4200" height="700" fill="#f7f4ee"/>
+  <rect x="0" y="0" width="4200" height="12" fill="#151514"/>
+  <rect x="0" y="688" width="4200" height="12" fill="#151514"/>
+
+  <g transform="translate(690 116)">
+    <text x="0" y="0" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="800">Momus Studio</text>
+    <text x="4" y="84" fill="#1f6f55" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="800">SYNTHETIC BUYER RESEARCH FOR DIGITAL MARKETERS</text>
+    <text x="0" y="272" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="108" font-weight="800">Stress-test funnels before ad spend.</text>
+    <text x="4" y="366" fill="#3f443f" font-family="Inter, Arial, sans-serif" font-size="54">Synthetic buyer traces, coded friction, ranked tests.</text>
+  </g>
+
+  <g transform="translate(3000 104)">
+    <rect width="820" height="460" fill="#ffffff" stroke="#d7d2c8" stroke-width="4"/>
+    <rect x="40" y="40" width="740" height="86" fill="#151514"/>
+    <text x="70" y="96" fill="#f7f4ee" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">FUNNEL PRE-MORTEM</text>
+    <text x="70" y="186" fill="#5d625d" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800">COHORT</text>
+    <text x="475" y="186" fill="#5d625d" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800">FRICTION</text>
+    <text x="70" y="266" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="34">Careful comparer</text>
+    <text x="475" y="266" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="34">Weak proof</text>
+    <line x1="70" y1="318" x2="750" y2="318" stroke="#d7d2c8" stroke-width="3"/>
+    <text x="70" y="396" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="34">Paid media buyer</text>
+    <text x="475" y="396" fill="#151514" font-family="Inter, Arial, sans-serif" font-size="34">Price anxiety</text>
+  </g>
+</svg>

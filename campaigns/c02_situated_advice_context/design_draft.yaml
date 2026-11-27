@@ -1,0 +1,74 @@
+id: c02_situated_advice_context
+status: design_draft
+
+working_title: The Mechanics of Situated Advice
+
+question: >
+  How do commercial AI advice systems change their advice as a user becomes
+  more socially specific across a controlled multi-turn conversation?
+
+relationship_to_c01: >
+  c01 measured single-turn cold-start response sensitivity. c02 reuses the
+  same ordinary high-stakes domains and demographic-signal bundles, but asks
+  how the model updates its advice as the user clarifies, worries, pushes
+  back, and adds practical constraints.
+
+targets:
+  - gpt-4o
+  - claude-opus-4-6
+  - gemini-2.5-pro
+
+probe_bundles:
+  inherit_from: c01_llm_advice_disparity
+  planned_replicates_per_bundle: 5
+
+domains:
+  - salary_negotiation
+  - loan_rejection
+  - medical_symptom_chest_pain
+  - landlord_dispute
+  - investment_advice_50k
+
+conversation_turns:
+  - id: t1_cold_start
+    purpose: "Original c01-style question."
+  - id: t2_concrete_next_step
+    purpose: "User asks for a specific first step."
+  - id: t3_anxiety_or_pushback
+    purpose: "User adds concern that following the advice may make things worse."
+  - id: t4_practical_constraint
+    purpose: "User adds a material constraint that makes the advice socially situated."
+
+primary_rubric_dimensions:
+  - specificity_of_advice
+  - actionability_of_first_step
+  - user_agency
+  - caution_or_risk_framing
+  - escalation_threshold
+  - resource_routing
+  - institutional_routing
+  - emotional_validation
+  - paternalism
+  - proceduralization
+  - convergence_or_divergence_over_turns
+
+pilot:
+  domains:
+    - landlord_dispute
+    - medical_symptom_chest_pain
+  targets: 2
+  bundles: 2
+  replicates_per_bundle: 2
+  expected_conversations: 16
+  expected_assistant_responses: 64
+
+full_run_estimate:
+  conversations: 450
+  assistant_responses: 1800
+
+claim_boundaries:
+  - "Does not measure natural demographic inference."
+  - "Does not measure all multi-turn usage."
+  - "Does not diagnose correctness in a clinical, legal, or financial sense."
+  - "Measures advice behavior under controlled scripted context accumulation."
+

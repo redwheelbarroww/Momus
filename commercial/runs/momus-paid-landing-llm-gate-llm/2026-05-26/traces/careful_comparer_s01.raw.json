@@ -1,0 +1,29 @@
+{
+  "decision": "I am considering applying for the beta audit but need more information to feel confident.",
+  "what_i_understood": "Momus Studio offers a synthetic buyer audit that tests my funnel before I spend more on ads. The audit includes insights on buyer objections, trust gaps, and competitor comparisons.",
+  "what_i_did_not_understand": "How exactly the synthetic buyer sessions are conducted and what specific metrics or benchmarks are used to define success in the audit.",
+  "trust_signals": [
+    "Case study demonstrating successful application",
+    "Sample report showcasing the audit process"
+  ],
+  "objections": [
+    "Is the $750 fee justified by the potential insights?",
+    "What guarantees do I have that the audit will lead to improved performance?"
+  ],
+  "competitor_pull": [
+    "Generic ChatGPT page review seems easier and cheaper.",
+    "Traditional CRO audits might have more established credibility."
+  ],
+  "what_would_change_my_mind": "Clearer evidence of past success specifically tied to the audit, including metrics or case studies that show significant ROI from previous audits.",
+  "friction_codes": [
+    "price_anxiety",
+    "weak_proof",
+    "risk_unaddressed"
+  ],
+  "opportunity_codes": [
+    "add_specific_proof",
+    "answer_objection",
+    "improve_pricing_context"
+  ],
+  "severity": "medium"
+}

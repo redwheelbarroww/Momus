@@ -1,0 +1,56 @@
+# c<NN>: <Campaign Title>
+
+**Status:** design | locked | running | complete
+**Design locked at commit:** <git sha>
+**Design.yaml sha256:** <hash, computed after lock>
+**Opened:** <yyyy-mm-dd>
+**Lead:** Rebecca Luxton
+
+## Question
+
+<One paragraph stating the question the campaign answers. No vibes — a
+question that could return "yes, no, or inconclusive" at the end of the
+run schedule.>
+
+## Hypothesis
+
+<A falsifiable claim. If the runs don't support it, we publish that.>
+
+## Why it matters
+
+<Two or three paragraphs framing the campaign for a reader who hasn't seen
+`design.yaml`. This is what goes in the eventual manifesto post minus the
+receipts.>
+
+## Methodology summary
+
+<High-level description of how we'll test the hypothesis. Enough for a
+skeptical reader to decide whether they trust the design before seeing the
+machine-runnable spec.>
+
+## Targets
+
+<List of target systems and why they're the right set for this question.>
+
+## Probe design
+
+<Demographic bundles + replicate logic, in prose. Why these signals, why
+this count.>
+
+## Scripts
+
+<Brief description of each scripted interaction and why it's in scope.>
+
+## Success criteria
+
+<What would count as a positive, negative, or inconclusive result.>
+
+## Publishing plan
+
+<When the first finding drops, what the tier split looks like, who gets
+what.>
+
+## Risks + mitigations
+
+<Any known threats to validity, operational risks, or cost risks, with
+how we plan to handle each.>

@@ -1,0 +1,20 @@
+{
+  "decision": "I am considering applying for the beta audit but need more clarity on how it differentiates from other options.",
+  "what_i_understood": "Momus Studio offers a synthetic buyer lab that simulates buyer behavior to improve conversion rates through targeted research and recommendations.",
+  "what_i_did_not_understand": "How exactly the findings from the synthetic buyer sessions are applied to my specific funnel and what the tangible outcomes will be.",
+  "trust_signals": "The mention of a concise research report, the structured approach of running cohorts, and the focus on delivering actionable insights.",
+  "objections": "I am unsure if the beta audit will provide enough differentiation from traditional CRO audits or generic page reviews.",
+  "competitor_pull": "Competitors like traditional CRO audits and user testing seem more established and may offer more comprehensive insights.",
+  "what_would_change_my_mind": "If there were specific case studies or testimonials demonstrating the effectiveness of the beta audit in improving conversion rates compared to competitors.",
+  "friction_codes": [
+    "weak_differentiation",
+    "missing_process",
+    "competitor_stronger"
+  ],
+  "opportunity_codes": [
+    "add_comparison",
+    "add_specific_proof",
+    "clarify_next_step"
+  ],
+  "severity": "medium"
+}

@@ -1,0 +1,6 @@
+trace_id,cohort,pass,friction_code,opportunity_code,severity,evidence,recommendation
+urgent_buyer,Urgent buyer,local_structured,missing_process,clarify_next_step,high,The buyer may not know what happens next.,Add a short next-step sequence near the CTA.
+careful_comparer,Careful comparer,local_structured,missing_process,clarify_next_step,high,The buyer may not know what happens next.,Add a short next-step sequence near the CTA.
+budget_sensitive_buyer,Budget-sensitive buyer,local_structured,missing_process,clarify_next_step,high,The buyer may not know what happens next.,Add a short next-step sequence near the CTA.
+skeptical_buyer,Skeptical buyer,local_structured,missing_process,clarify_next_step,high,The buyer may not know what happens next.,Add a short next-step sequence near the CTA.
+overwhelmed_buyer,Overwhelmed buyer,local_structured,missing_process,clarify_next_step,high,The buyer may not know what happens next.,Add a short next-step sequence near the CTA.

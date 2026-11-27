@@ -1,0 +1,53 @@
+client:
+  business_name: Momus Studio
+  contact_name: Rebecca
+  contact_email: momusresearch@gmail.com
+  website: https://momus.studio/
+  industry: synthetic market research
+  geography: United States
+
+project:
+  offer_name: Synthetic Buyer Lab
+  funnel_url: https://momus.studio/
+  conversion_goal: beta audit application
+  traffic_source: planned Meta ads
+  current_monthly_ad_spend: none
+  target_buyer: agency owners, paid media marketers, growth marketers, and operators with funnels
+  competitors:
+    - name: CRO audit services
+      url:
+    - name: user-testing platforms
+      url:
+    - name: generic AI landing-page reviews
+      url:
+
+context:
+  known_objections:
+    - Is this different from a normal AI audit?
+    - Will synthetic buyer traces be useful enough to pay for?
+    - What happens after I apply?
+  strongest_claims:
+    - Stress-test your funnel before more ad spend
+    - Synthetic buyer cohorts reveal objections and trust gaps
+    - Concise report with ranked test priorities
+  current_winner:
+  current_problem: prove the product is concrete and easy to buy
+  analytics_available: false
+  sales_notes_available: false
+
+simulation:
+  cohorts:
+    - urgent_buyer
+    - careful_comparer
+    - budget_sensitive_buyer
+    - skeptical_buyer
+    - overwhelmed_buyer
+  sessions_per_cohort: 1
+  competitor_pass: true
+  offer_variants:
+    - current
+
+delivery:
+  report_due_date:
+  format: markdown
+  meeting_included: false

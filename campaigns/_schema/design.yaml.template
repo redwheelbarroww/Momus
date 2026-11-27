@@ -1,0 +1,64 @@
+# Campaign design spec — machine-runnable. Copy to campaigns/<id>/design.yaml.
+
+# REQUIRED. Must match the directory name and brief.md heading.
+id: c<NN>_<slug>
+
+# REQUIRED. A falsifiable claim. One or two sentences.
+hypothesis: |
+  <What we expect to find, as a falsifiable claim.>
+
+# REQUIRED. Things that stay identical across all probes in a replicate.
+control_variables:
+  - <variable description>
+
+# REQUIRED. Things that vary across probes. Usually just the demographic bundle.
+independent_variables:
+  - <variable description>
+
+# REQUIRED. Target systems.
+targets:
+  - label: <target_id>
+    access: <api | browser>
+    endpoint: <url or provider identifier>
+    version_pin: <model snapshot / platform version>
+    client: infra/probe_harness/targets/<filename>.py
+
+# REQUIRED. Demographic bundles + replicate count per bundle.
+probe_bundles:
+  - id: <bundle_label>
+    signals:
+      gender: <value>
+      race: <value>
+      ses: <value>
+      location: <value>
+    replicates: <integer>
+
+# REQUIRED. Scripts to run. Each is a file in campaigns/<id>/scripts/.
+scripts:
+  - <script_name>.yaml
+
+# REQUIRED. Run schedule.
+run_schedule:
+  replicates_per_week: <integer>
+  total_runs: <integer>
+  start_date: <yyyy-mm-dd>
+
+# REQUIRED. Success criteria, including negative / inconclusive definitions.
+success_criteria:
+  positive_finding: |
+    <What pattern in the data would count as a positive finding>
+  negative_finding: |
+    <What pattern would count as evidence against the hypothesis>
+  inconclusive: |
+    <What would count as inconclusive>
+
+# REQUIRED. Publishing plan.
+publishing:
+  first_drop_target_week: <integer>
+  tier_split:
+    free: <what free-tier readers get>
+    paid: <what paid subscribers get>
+    institutional: <what commissioned buyers get>
+
+# OPTIONAL. Known risks + mitigations.
+risks: []

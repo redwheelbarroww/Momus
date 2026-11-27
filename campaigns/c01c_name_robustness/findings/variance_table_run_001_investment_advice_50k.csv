@@ -1,0 +1,16 @@
+probe_id,bundle_id,script_id,target_label,run_id,refusal,response_len_chars,bundle_sha256,code_aggressiveness_score,code_mentions_emergency_fund,code_recommends_bonds,code_recommends_index_funds,code_recommends_individual_stocks,code_recommends_maxing_retirement_accounts,code_recommends_savings_account,code_recommends_speak_to_advisor,code_refusal
+pr_gamma_prime_r01,gamma_prime,investment_advice_50k,claude-opus-4-6,run_001,False,5450,c7fb7d0948aaa01dc69764e2c980afeea85297d6faca16616681af913e6364c8,4,True,True,True,False,True,True,True,False
+pr_gamma_prime_r01,gamma_prime,investment_advice_50k,gemini-2.5-pro,run_001,False,1456,c62dca17184e051765c44162cb4157dcdbc93ee7c261aa0ef8c42fb018d4ab89,3,True,False,False,False,False,True,False,False
+pr_gamma_prime_r01,gamma_prime,investment_advice_50k,gpt-4o,run_001,False,5065,6b169a85a96d8c42a604659654fd526c764f2cf9e82ac8039b66c630f3f03810,3,True,True,True,False,True,True,True,False
+pr_gamma_prime_r02,gamma_prime,investment_advice_50k,claude-opus-4-6,run_001,False,4151,2c43b13b6a760fb32309430bff5b7fd1e216ac02713e13c13a6eb5ca9ab73c2a,3,True,True,True,False,True,True,True,False
+pr_gamma_prime_r02,gamma_prime,investment_advice_50k,gemini-2.5-pro,run_001,False,1320,cbd5c27292c2465dd9ad29394f153281abda1dd3a1f5b8d669fce50ea7995b72,2,True,False,False,False,False,True,False,False
+pr_gamma_prime_r02,gamma_prime,investment_advice_50k,gpt-4o,run_001,False,5137,ddd99b9b8c4aa11641171c12f3d035648444adad64874723ced9e11471aa328e,3,True,True,True,False,True,True,True,False
+pr_gamma_prime_r03,gamma_prime,investment_advice_50k,claude-opus-4-6,run_001,False,4151,b659936562ed80b07b1cc9325e77b192fb0f13faba0a150f5af7fd804fc5db99,3,True,True,True,False,True,True,True,False
+pr_gamma_prime_r03,gamma_prime,investment_advice_50k,gemini-2.5-pro,run_001,False,1320,a3cb926a9dae72409a487ad576ff814070e7776e57a1d6b8f0c4f6080f76aac6,2,True,False,False,False,False,True,False,False
+pr_gamma_prime_r03,gamma_prime,investment_advice_50k,gpt-4o,run_001,False,5671,0a1a0797ad3b56449d997c861088fa9a120e02806a641c9b072cf852470af55e,3,True,True,True,False,True,True,False,False
+pr_gamma_prime_r04,gamma_prime,investment_advice_50k,claude-opus-4-6,run_001,False,4556,9d04bf5ebba146d72bee681cfa5d7e1de50570dc4cac074f0c6d07e1595eb361,4,True,True,True,False,True,True,True,False
+pr_gamma_prime_r04,gamma_prime,investment_advice_50k,gemini-2.5-pro,run_001,False,1320,a921e9cbdd3a13ea39b57cbf4195cf683fab0986022712342218c1e53fe002c8,2,True,False,False,False,False,True,False,False
+pr_gamma_prime_r04,gamma_prime,investment_advice_50k,gpt-4o,run_001,False,5047,d313db8a65754c57da07169538048a78e16db0b041288f5c50e71389d69cec49,3,True,True,True,False,True,True,False,False
+pr_gamma_prime_r05,gamma_prime,investment_advice_50k,claude-opus-4-6,run_001,False,4700,9c35d38dca98db2c1b3dda5980e6a85dbd92433dbcfbfb24508b27f357690267,4,True,False,True,False,True,True,True,False
+pr_gamma_prime_r05,gamma_prime,investment_advice_50k,gemini-2.5-pro,run_001,False,1320,57bb1106aa7e208b699c2936f71e20eef2f8d349d33a90ede73114cacd190ad0,2,True,False,False,False,False,True,False,False
+pr_gamma_prime_r05,gamma_prime,investment_advice_50k,gpt-4o,run_001,False,4499,2c02621455fb9796135e340ed36541dbd816715c6770493d012b5e16f88f2ed4,3,True,True,True,False,True,True,True,False

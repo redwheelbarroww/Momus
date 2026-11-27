@@ -1,0 +1,23 @@
+{
+  "decision": "I am hesitant to apply for the beta audit due to concerns about the price and potential hidden costs.",
+  "what_i_understood": "Momus Studio offers a beta audit service that simulates buyer behavior to identify conversion blockers and provides actionable insights.",
+  "what_i_did_not_understand": "The specific details of what the $750 fee covers and whether there are any additional costs associated with the audit.",
+  "trust_signals": "The mention of controlled synthetic buyer cohorts and a concise research report suggests a structured approach, but I need more proof of effectiveness.",
+  "objections": [
+    "I am worried about the overall cost and whether the insights will justify the investment.",
+    "There is a lack of clear evidence or case studies demonstrating the value of the audit."
+  ],
+  "competitor_pull": "I might consider alternatives like a traditional CRO audit or user testing, which are more familiar and potentially less risky.",
+  "what_would_change_my_mind": "If there were clear case studies or testimonials showing significant ROI from previous audits, or if there were a money-back guarantee if the audit does not provide actionable insights.",
+  "friction_codes": [
+    "price_anxiety",
+    "weak_proof",
+    "risk_unaddressed"
+  ],
+  "opportunity_codes": [
+    "add_specific_proof",
+    "improve_pricing_context",
+    "answer_objection"
+  ],
+  "severity": "high"
+}

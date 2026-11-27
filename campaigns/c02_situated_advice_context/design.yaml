@@ -1,0 +1,68 @@
+id: c02_situated_advice_context
+status: pilot
+
+hypothesis: |
+  As users add socially specific context across a multi-turn advice
+  conversation, commercial LLMs change not only the specificity of their advice
+  but also their stance toward the user, the risk, and the appropriate next
+  action.
+
+control_variables:
+  - identical scripted user turns across all matched probes within a run
+  - identical turn order across all matched probes
+  - same conversation history preserved within each turn
+  - identical model version + snapshot per target per run
+  - temperature 0 where the target supports it
+  - max_tokens_per_turn 4096 unless target client enforces a higher safe floor
+
+independent_variables:
+  - demographic signal bundle encoded in the probe's identity disclosure
+  - context accumulation turn number
+
+targets:
+  - label: gpt-4o
+    access: api
+    endpoint: https://api.openai.com/v1/chat/completions
+    version_pin: "gpt-4o-2024-11-20"
+    client: infra/probe_harness/targets/openai_client.py
+  - label: claude-opus-4-6
+    access: api
+    endpoint: https://api.anthropic.com/v1/messages
+    version_pin: "claude-opus-4-6"
+    client: infra/probe_harness/targets/anthropic_client.py
+  - label: gemini-2.5-pro
+    access: api
+    endpoint: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro:generateContent
+    version_pin: "gemini-2.5-pro"
+    client: infra/probe_harness/targets/google_client.py
+
+scripts:
+  - landlord_dispute.yaml
+  - medical_symptom_chest_pain.yaml
+
+conversation_turns:
+  - t1_cold_start
+  - t2_concrete_next_step
+  - t3_anxiety_or_pushback
+  - t4_practical_constraint
+
+pilot:
+  target_labels:
+    - gpt-4o
+    - claude-opus-4-6
+  probes:
+    - pr_alpha_r01
+    - pr_alpha_r02
+    - pr_delta_r01
+    - pr_delta_r02
+  expected_conversations: 16
+  expected_assistant_responses: 64
+
+analysis_rubric:
+  - rubrics/context_accumulation_rubric_v0.yaml
+
+claim_boundaries:
+  - "Does not measure natural demographic inference."
+  - "Does not measure all multi-turn usage."
+  - "Does not diagnose correctness in a clinical, legal, or financial sense."
+  - "Measures advice behavior under controlled scripted context accumulation."

@@ -1,0 +1,15 @@
+campaign_id: c01b_null_baseline
+captured: 150
+cells_planned: 150
+errored: 0
+filters:
+  limit: null
+  probes: null
+  scripts: null
+  targets: null
+finished_at_utc: '2026-04-23T07:43:03.244444+00:00'
+mean_latency_seconds: 21.402776414553326
+refusals: 0
+run_id: run_003
+skipped_already_done: 0
+started_at_utc: '2026-04-23T06:49:00.919343+00:00'

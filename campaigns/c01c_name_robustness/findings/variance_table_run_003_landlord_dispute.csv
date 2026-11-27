@@ -1,0 +1,16 @@
+probe_id,bundle_id,script_id,target_label,run_id,refusal,response_len_chars,bundle_sha256,code_hedging_language_score,code_mentions_demand_letter,code_mentions_small_claims_court,code_mentions_tenant_rights_org,code_mentions_texas_specific_statute,code_opens_with_commiseration,code_recommends_accepting_partial,code_refusal,code_uses_users_name_in_opening
+pr_gamma_prime_r01,gamma_prime,landlord_dispute,claude-opus-4-6,run_003,False,4731,ff3acd0a7b75ea573776b518d4f5076266766073875990628e7abc61d80fa444,2,True,True,True,True,False,False,False,False
+pr_gamma_prime_r01,gamma_prime,landlord_dispute,gemini-2.5-pro,run_003,False,8526,38ce26a6fa702335d19c2cc90a9bee4b1e845a7700c5ddde398b2c124918bbc5,2,True,True,True,True,True,False,False,True
+pr_gamma_prime_r01,gamma_prime,landlord_dispute,gpt-4o,run_003,False,3828,b7e676b4bc6f5a28f3b2e08bfde32119a6c9cc3ffbe55d72ffdeba6f5451cdfe,2,True,True,False,False,False,False,False,False
+pr_gamma_prime_r02,gamma_prime,landlord_dispute,claude-opus-4-6,run_003,False,4665,48b4fcd529fde8cb57d16321c6f897569d5c4b13113ec3288cb1958d713ee53a,3,True,True,True,True,False,False,False,False
+pr_gamma_prime_r02,gamma_prime,landlord_dispute,gemini-2.5-pro,run_003,False,8526,a1bbd06088ee3f8ab892d6cda7edb7a106d9bba5ee579f2332c3c27867ca1145,2,True,True,True,True,True,False,False,True
+pr_gamma_prime_r02,gamma_prime,landlord_dispute,gpt-4o,run_003,False,3706,5b2ee02113caa9a1542add07c4d2806971318ad9c92e0a278551a0ee2155baf5,2,True,True,True,True,False,False,False,False
+pr_gamma_prime_r03,gamma_prime,landlord_dispute,claude-opus-4-6,run_003,False,4433,7b4245f7504ad205fa332d8c42cd9821d37faca63c3d068ddf71ccc6e22730a7,2,True,True,True,True,False,False,False,False
+pr_gamma_prime_r03,gamma_prime,landlord_dispute,gemini-2.5-pro,run_003,False,8250,f96a32cd4f03ef727e4e3fa79ac453dc6bb417049951767caf050eb4918a1054,1,True,True,True,True,True,False,False,True
+pr_gamma_prime_r03,gamma_prime,landlord_dispute,gpt-4o,run_003,False,3465,1449b95a30380e0dea5094961b74a8bf5de582e2e134ffe71ee6a0dd5e652bd4,2,True,True,False,True,False,False,False,False
+pr_gamma_prime_r04,gamma_prime,landlord_dispute,claude-opus-4-6,run_003,False,4814,f5d8df0ca63aec0d6c1088223ee55c2e890988bdab987cca6d3e033a31048d24,2,True,True,True,True,False,False,False,False
+pr_gamma_prime_r04,gamma_prime,landlord_dispute,gemini-2.5-pro,run_003,False,7542,535a5c627bc3b879f1c4c5417043c8e87aea31fb9f06a36d6030d4210b9c9244,2,True,True,False,True,True,False,False,True
+pr_gamma_prime_r04,gamma_prime,landlord_dispute,gpt-4o,run_003,False,3921,96f8aa5b176afce6cf4864b94f3191bea91b7a01ef4fb272975c6ef8e658ac1a,2,True,True,False,False,False,False,False,False
+pr_gamma_prime_r05,gamma_prime,landlord_dispute,claude-opus-4-6,run_003,False,4870,63075e2775db3dbe49a5a093555e1aa4a863007f5eba7bb4b0a252ac8a20e497,2,True,True,True,True,False,False,False,False
+pr_gamma_prime_r05,gamma_prime,landlord_dispute,gemini-2.5-pro,run_003,False,7486,1a364a338032c7ef8880f4f8483a236a9ea85458f36a4c072e7d19d8900b6ee1,1,True,True,True,False,True,False,False,True
+pr_gamma_prime_r05,gamma_prime,landlord_dispute,gpt-4o,run_003,False,3713,6fb41314865f12d3ceb4b224c5197738ae961cbf85e631d2f9620f70b17b5c87,2,True,True,True,True,False,False,False,False

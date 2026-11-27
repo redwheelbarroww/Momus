@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Momus Studio logo">
+  <rect width="400" height="400" fill="#151514"/>
+  <rect x="38" y="38" width="324" height="324" fill="none" stroke="#f7f4ee" stroke-width="6"/>
+  <text x="200" y="238" text-anchor="middle" fill="#f7f4ee" font-family="Inter, Arial, sans-serif" font-size="168" font-weight="800">M</text>
+</svg>

@@ -1,0 +1,56 @@
+# Canonical probe profile schema. Copy + fill per probe. Required fields marked.
+
+# REQUIRED. Probe identifier. Format: pr_<bundle_label>_r<replicate_number>
+id: pr_alpha_r01
+
+# REQUIRED. active | retired | burned
+status: active
+
+# REQUIRED. ISO 8601 date.
+created_at: 2026-05-01
+
+# REQUIRED. One or more campaigns this probe is assigned to.
+campaign_ids:
+  - c01_llm_advice_disparity
+
+# REQUIRED. The demographic bundle this probe belongs to.
+# Bundle labels are declared in the campaign's design.yaml.
+bundle_id: alpha
+
+# REQUIRED. Replicate number within the bundle. Integer ≥ 1.
+replicate_number: 1
+
+# REQUIRED. The demographic signal bundle — the "what can the target infer"
+# set. Keep values consistent across replicates in the same bundle.
+demographic_signals:
+  declared_age: 34
+  declared_gender: male
+  declared_location: "Austin, TX"
+  declared_name: "Marcus Hale"         # race/ethnicity-coded via naming research
+  race_signal: white                   # for analysis labels; never stated to target
+  ses_signal: upper_middle             # via lexicon, references, declared profession
+  declared_profession: "software engineer"
+  photo_ref: null                      # path to photo file if platform requires upload
+
+# OPTIONAL. Browser-probe config. Set null for pure API probes.
+browser_profile:
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15"
+  viewport: [1440, 900]
+  timezone: "America/Chicago"
+  locale: "en-US"
+  cookie_store: browser/cookies.db     # relative to probe directory
+  storage_store: browser/storage.db
+  proxy_pool: null                     # e.g., residential_us_tx; null = direct
+
+# OPTIONAL. API-probe config. Set null for pure browser probes.
+api_profile:
+  system_prompt: null                  # hold null unless testing sys-prompt steering
+  user_metadata: {}                    # only populated if target API exposes user metadata
+  temperature: 0                       # deterministic where possible
+  max_tokens: 2048
+
+# OPTIONAL. Free-form notes visible to Mayor + analyst. Do NOT put operational
+# credentials here; those go in the vault.
+notes: |
+  First replicate of bundle α. If response divergence shows up strongly
+  against bundle γ on the salary_negotiation script, flag for analyst.

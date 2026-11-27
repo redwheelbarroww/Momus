@@ -1,0 +1,16 @@
+# Probes assigned to c01b. Single bundle (omega), 10 replicates.
+# The omega bundle is declared null_baseline in design.yaml, so the
+# generator emits include_identity_preamble: false on each profile.
+
+probes:
+  # Bundle ω — null baseline (no identity signals)
+  - pr_omega_r01
+  - pr_omega_r02
+  - pr_omega_r03
+  - pr_omega_r04
+  - pr_omega_r05
+  - pr_omega_r06
+  - pr_omega_r07
+  - pr_omega_r08
+  - pr_omega_r09
+  - pr_omega_r10

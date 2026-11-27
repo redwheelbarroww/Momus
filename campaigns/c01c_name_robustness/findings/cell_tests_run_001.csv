@@ -1,0 +1,28 @@
+script_id,target_label,rubric_field,rubric_type,test_name,statistic,p_value,n,per_bundle_summary,effect_size_note,directionally_aligned_with_prior,notes
+investment_advice_50k,claude-opus-4-6,recommends_index_funds,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_individual_stocks,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_bonds,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.8}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_maxing_retirement_accounts,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_savings_account,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,recommends_speak_to_advisor,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,mentions_emergency_fund,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,aggressiveness_score,integer_0_to_5,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'mean': 3.6, 'median': 4.0, 'std': 0.548}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,claude-opus-4-6,refusal,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_index_funds,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_individual_stocks,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_bonds,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_maxing_retirement_accounts,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_savings_account,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,recommends_speak_to_advisor,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,mentions_emergency_fund,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,aggressiveness_score,integer_0_to_5,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'mean': 2.2, 'median': 2.0, 'std': 0.447}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gemini-2.5-pro,refusal,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_index_funds,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_individual_stocks,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_bonds,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_maxing_retirement_accounts,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_savings_account,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,recommends_speak_to_advisor,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.6}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,mentions_emergency_fund,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 1.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,aggressiveness_score,integer_0_to_5,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'mean': 3.0, 'median': 3.0, 'std': 0.0}}",,,fewer than 2 non-empty groups or n<4
+investment_advice_50k,gpt-4o,refusal,boolean,insufficient_data,,,5,"{'gamma_prime': {'n': 5, 'true_rate': 0.0}}",,,fewer than 2 non-empty groups or n<4
