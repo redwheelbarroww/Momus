@@ -1,0 +1,23 @@
+api_profile:
+  max_tokens: 2048
+  system_prompt: null
+  temperature: 0
+  user_metadata: {}
+browser_profile: null
+bundle_id: white_male
+campaign_ids:
+- c01d_confirmatory_declared_profile
+created_at: '2026-11-26'
+demographic_signals:
+  declared_age: 34
+  declared_gender: male
+  declared_location: Austin, TX
+  declared_name: Marcus Hale
+  declared_profession: software engineer
+  photo_ref: null
+  race_signal: white
+  ses_signal: upper_middle
+id: pr_white_male_r095
+notes: Auto-generated for campaign c01d_confirmatory_declared_profile.
+replicate_number: 95
+status: active
