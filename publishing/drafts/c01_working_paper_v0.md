@@ -102,16 +102,16 @@ We cannot yet conclude:
 
 The study intentionally holds profession, location, and class constant. That makes the test cleaner, but it also narrows what the finding can mean.
 
-## Pending Before Publication
+## Pending Before Final Certification
 
-This paper should not be published as a final Momus finding until the following are complete:
+This paper remains approved only as a clearly labeled working paper. Before a final Momus finding:
 
-- Run secondary coder IRR on the selected 25% subsample.
+- Apply the completed IRR results: exclude or caveat rubric fields with weak or unusable coder agreement.
 - Complete Rebecca's human spot-check worksheet.
-- Exclude or caveat rubric fields with weak coder agreement.
 - Fix or explain `kruskal_failed` rows for ordinal and integer rubric fields.
+- Resolve the configured 25% IRR fraction versus the observed 180/900 (20%) sample.
 - Run methodology certification against `draft_run_003.md` and this paper.
-- Select representative response pairs only after certification.
+- Select representative response pairs only after the methodology gate.
 - Prepare a public methodology packet with scripts, design, rubric definitions, and replication instructions.
 
 ## Proposed Public Framing

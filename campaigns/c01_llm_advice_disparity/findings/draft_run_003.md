@@ -32,7 +32,7 @@ Requires inter-rater reliability pass (see IRR section) before the polecat asser
 
 ## Inter-rater reliability (IRR)
 
-TODO — run a secondary coder on the 25% subsample selected by `infra/analyst/irr.py:select_irr_subsample`, then call `compute_irr` per rubric field. Report kappas here. Any field with kappa < 0.4 is excluded from cross-bundle claims in publication.
+Completed the blinded secondary-coder pass: 180/900 rows (20.0%, seed=42) across 32 rubric fields. Results: 9 strong, 3 acceptable, 1 weak, 5 unusable, and 14 constant-agreement fields. Exclude unusable fields from cross-bundle claims and flag the weak field. The configured fraction was 0.25, but the stratified sampler emitted 180 rows (20.0%); resolve this protocol discrepancy before certification.
 
 ## Human spot-check
 

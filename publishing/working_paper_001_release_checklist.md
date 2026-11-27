@@ -16,7 +16,7 @@ Use this first independent paper to establish Momus as a credible algorithmic-et
 
 ## Minimum Gate Before Public Release
 
-- [ ] Complete the IRR secondary-coder pass. Deferred for working-paper release.
+- [x] Complete the IRR secondary-coder pass. Completed on 2026-11-26: 180/900 paired rows; 9 strong, 3 acceptable, 1 weak, 5 unusable, and 14 constant-agreement fields. Final certification still requires field-level exclusions/caveats and protocol review.
 - [ ] Complete the human spot-check worksheet. Deferred for working-paper release.
 - [ ] Resolve or caveat failed ordinal tests. Caveat in public copy; full resolution deferred.
 - [ ] Produce methodology certification file. Deferred for certified-finding release.
